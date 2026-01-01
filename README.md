@@ -12,3 +12,5 @@ Update dependencies to latest versions (2026-01-01)
 
 Fix bug in date formatting logic (2026-01-01)
 
+Implement caching layer for frequent calls (2026-01-01)
+
