@@ -14,3 +14,5 @@ Fix bug in date formatting logic (2026-01-01)
 
 Implement caching layer for frequent calls (2026-01-01)
 
+Write documentation for core modules (2026-01-02)
+
