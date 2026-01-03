@@ -15860,3 +15860,5 @@ Update README with usage examples (2026-01-03)
 
 Resolve merge conflicts and clean history (2026-01-03)
 
+Add type hints and improve readability (2026-01-03)
+
