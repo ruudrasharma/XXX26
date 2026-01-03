@@ -12980,3 +12980,5 @@ Update configuration and environment setup (2026-01-03)
 
 Fix edge case in data parser (2026-01-03)
 
+Update README with usage examples (2026-01-03)
+
