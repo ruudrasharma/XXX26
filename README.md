@@ -4630,3 +4630,5 @@ Update README with usage examples (2026-01-03)
 
 Add export to CSV functionality (2026-01-03)
 
+Add pagination support (2026-01-03)
+
