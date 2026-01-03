@@ -4648,3 +4648,5 @@ Resolve merge conflicts and clean history (2026-01-03)
 
 Improve search filtering logic (2026-01-03)
 
+Improve error handling in API client (2026-01-03)
+
