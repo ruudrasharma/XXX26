@@ -4646,3 +4646,5 @@ Fix bug in date formatting logic (2026-01-03)
 
 Resolve merge conflicts and clean history (2026-01-03)
 
+Improve search filtering logic (2026-01-03)
+
