@@ -4626,3 +4626,5 @@ Code cleanup and style fixes (2026-01-03)
 
 Code cleanup and style fixes (2026-01-03)
 
+Update README with usage examples (2026-01-03)
+
