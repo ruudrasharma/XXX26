@@ -60,3 +60,5 @@ Update README with usage examples (2026-01-04)
 
 Optimize database query performance (2026-01-04)
 
+Fix edge case in data parser (2026-01-04)
+
