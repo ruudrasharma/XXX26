@@ -12998,3 +12998,5 @@ Resolve merge conflicts and clean history (2026-01-04)
 
 Improve error handling in API client (2026-01-04)
 
+Add input validation for user forms (2026-01-04)
+
