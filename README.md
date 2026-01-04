@@ -4674,3 +4674,5 @@ Update CI pipeline configuration (2026-01-04)
 
 Code cleanup and style fixes (2026-01-04)
 
+Improve search filtering logic (2026-01-04)
+
