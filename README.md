@@ -46,3 +46,5 @@ Code cleanup and style fixes (2026-01-03)
 
 Add type hints and improve readability (2026-01-03)
 
+Update dependencies to latest versions (2026-01-04)
+
