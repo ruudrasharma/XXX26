@@ -4660,3 +4660,5 @@ Update dependencies to latest versions (2026-01-04)
 
 Fix timezone handling issues (2026-01-04)
 
+Update README with usage examples (2026-01-04)
+
