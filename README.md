@@ -4684,3 +4684,5 @@ Add input validation for user forms (2026-01-05)
 
 Improve logging and monitoring (2026-01-05)
 
+Update README with usage examples (2026-01-05)
+
