@@ -15894,3 +15894,5 @@ Improve error handling in API client (2026-01-07)
 
 Add input validation for user forms (2026-01-07)
 
+Fix minor UI alignment issues (2026-01-07)
+
