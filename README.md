@@ -80,3 +80,5 @@ Add unit tests for utility functions (2026-01-07)
 
 Write documentation for core modules (2026-01-07)
 
+Add input validation for user forms (2026-01-07)
+
