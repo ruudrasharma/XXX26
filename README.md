@@ -4702,3 +4702,5 @@ Update configuration and environment setup (2026-01-07)
 
 Add export to CSV functionality (2026-01-07)
 
+Resolve merge conflicts and clean history (2026-01-07)
+
