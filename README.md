@@ -4760,3 +4760,5 @@ Write documentation for core modules (2026-01-10)
 
 Fix timezone handling issues (2026-01-10)
 
+Update README with usage examples (2026-01-10)
+
