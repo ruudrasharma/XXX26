@@ -4722,3 +4722,5 @@ Add type hints and improve readability (2026-01-10)
 
 Fix timezone handling issues (2026-01-10)
 
+Improve search filtering logic (2026-01-10)
+
