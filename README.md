@@ -4728,3 +4728,5 @@ Refactor authentication module (2026-01-10)
 
 Add pagination support (2026-01-10)
 
+Add export to CSV functionality (2026-01-10)
+
