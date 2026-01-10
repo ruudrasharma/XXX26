@@ -104,3 +104,5 @@ Update dependencies to latest versions (2026-01-09)
 
 Fix minor UI alignment issues (2026-01-09)
 
+Update configuration and environment setup (2026-01-10)
+
