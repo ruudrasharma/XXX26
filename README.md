@@ -4774,3 +4774,5 @@ Add pagination support (2026-01-10)
 
 Update CI pipeline configuration (2026-01-10)
 
+Fix timezone handling issues (2026-01-10)
+
