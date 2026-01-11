@@ -4798,3 +4798,5 @@ Update CI pipeline configuration (2026-01-11)
 
 Add type hints and improve readability (2026-01-11)
 
+Improve error handling in API client (2026-01-11)
+
