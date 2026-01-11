@@ -122,3 +122,5 @@ Improve error handling in API client (2026-01-11)
 
 Add unit tests for utility functions (2026-01-11)
 
+Refactor legacy code to use modern patterns (2026-01-11)
+
