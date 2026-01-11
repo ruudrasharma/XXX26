@@ -4792,3 +4792,5 @@ Fix minor UI alignment issues (2026-01-11)
 
 Code cleanup and style fixes (2026-01-11)
 
+Fix timezone handling issues (2026-01-11)
+
