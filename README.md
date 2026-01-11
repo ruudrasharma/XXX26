@@ -13100,3 +13100,5 @@ Improve logging and monitoring (2026-01-11)
 
 Update README with usage examples (2026-01-11)
 
+Fix edge case in data parser (2026-01-11)
+
