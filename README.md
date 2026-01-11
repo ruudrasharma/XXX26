@@ -4786,3 +4786,5 @@ Fix edge case in data parser (2026-01-11)
 
 Update dependencies to latest versions (2026-01-11)
 
+Update configuration and environment setup (2026-01-11)
+
