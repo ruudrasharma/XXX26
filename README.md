@@ -4818,3 +4818,5 @@ Optimize database query performance (2026-01-12)
 
 Fix minor UI alignment issues (2026-01-12)
 
+Fix timezone handling issues (2026-01-12)
+
