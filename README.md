@@ -144,3 +144,5 @@ Implement new feature for report generation (2026-01-12)
 
 Implement new feature for report generation (2026-01-12)
 
+Write documentation for core modules (2026-01-12)
+
