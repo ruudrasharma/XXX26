@@ -4812,3 +4812,5 @@ Add export to CSV functionality (2026-01-11)
 
 Refactor authentication module (2026-01-12)
 
+Update configuration and environment setup (2026-01-12)
+
