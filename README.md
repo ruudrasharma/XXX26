@@ -4820,3 +4820,5 @@ Fix minor UI alignment issues (2026-01-12)
 
 Fix timezone handling issues (2026-01-12)
 
+Update dependencies to latest versions (2026-01-13)
+
