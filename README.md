@@ -4822,3 +4822,5 @@ Fix timezone handling issues (2026-01-12)
 
 Update dependencies to latest versions (2026-01-13)
 
+Resolve merge conflicts and clean history (2026-01-13)
+
