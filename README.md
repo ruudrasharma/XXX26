@@ -13122,3 +13122,5 @@ Fix minor UI alignment issues (2026-01-13)
 
 Code cleanup and style fixes (2026-01-13)
 
+Update README with usage examples (2026-01-13)
+
