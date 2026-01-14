@@ -154,3 +154,5 @@ Add type hints and improve readability (2026-01-12)
 
 Update dependencies to latest versions (2026-01-14)
 
+Optimize database query performance (2026-01-14)
+
