@@ -4862,3 +4862,5 @@ Add pagination support (2026-01-16)
 
 Optimize database query performance (2026-01-16)
 
+Fix bug in date formatting logic (2026-01-16)
+
