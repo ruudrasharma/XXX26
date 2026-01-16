@@ -4892,3 +4892,5 @@ Update dependencies to latest versions (2026-01-16)
 
 Improve error handling in API client (2026-01-16)
 
+Add type hints and improve readability (2026-01-16)
+
