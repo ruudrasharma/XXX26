@@ -4866,3 +4866,5 @@ Fix bug in date formatting logic (2026-01-16)
 
 Handle edge cases in file processing (2026-01-16)
 
+Update README with usage examples (2026-01-16)
+
