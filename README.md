@@ -13152,3 +13152,5 @@ Code cleanup and style fixes (2026-01-16)
 
 Refactor legacy code to use modern patterns (2026-01-16)
 
+Improve error handling in API client (2026-01-16)
+
