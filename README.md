@@ -4894,3 +4894,5 @@ Improve error handling in API client (2026-01-16)
 
 Add type hints and improve readability (2026-01-16)
 
+Update README with usage examples (2026-01-16)
+
