@@ -4912,3 +4912,5 @@ Add export to CSV functionality (2026-01-17)
 
 Update CI pipeline configuration (2026-01-17)
 
+Fix minor UI alignment issues (2026-01-17)
+
