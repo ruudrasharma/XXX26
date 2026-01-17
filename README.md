@@ -15990,3 +15990,5 @@ Code cleanup and style fixes (2026-01-17)
 
 Fix bug in date formatting logic (2026-01-17)
 
+Refactor legacy code to use modern patterns (2026-01-17)
+
