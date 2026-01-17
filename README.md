@@ -204,3 +204,5 @@ Optimize database query performance (2026-01-17)
 
 Fix minor UI alignment issues (2026-01-17)
 
+Refactor legacy code to use modern patterns (2026-01-17)
+
