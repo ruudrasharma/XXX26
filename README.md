@@ -4926,3 +4926,5 @@ Update README with usage examples (2026-01-17)
 
 Add export to CSV functionality (2026-01-17)
 
+Update CI pipeline configuration (2026-01-17)
+
