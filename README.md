@@ -13160,3 +13160,5 @@ Fix edge case in data parser (2026-01-17)
 
 Write documentation for core modules (2026-01-17)
 
+Improve error handling in API client (2026-01-17)
+
