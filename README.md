@@ -4946,3 +4946,5 @@ Fix edge case in data parser (2026-01-18)
 
 Add export to CSV functionality (2026-01-18)
 
+Improve search filtering logic (2026-01-18)
+
