@@ -212,3 +212,5 @@ Fix minor UI alignment issues (2026-01-18)
 
 Fix edge case in data parser (2026-01-18)
 
+Update README with usage examples (2026-01-18)
+
