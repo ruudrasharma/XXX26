@@ -214,3 +214,5 @@ Fix edge case in data parser (2026-01-18)
 
 Update README with usage examples (2026-01-18)
 
+Optimize database query performance (2026-01-18)
+
