@@ -4938,3 +4938,5 @@ Refactor authentication module (2026-01-17)
 
 Add export to CSV functionality (2026-01-18)
 
+Update README with usage examples (2026-01-18)
+
