@@ -4980,3 +4980,5 @@ Code cleanup and style fixes (2026-01-19)
 
 Handle edge cases in file processing (2026-01-19)
 
+Add export to CSV functionality (2026-01-19)
+
