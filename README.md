@@ -4984,3 +4984,5 @@ Add export to CSV functionality (2026-01-19)
 
 Fix timezone handling issues (2026-01-19)
 
+Update README with usage examples (2026-01-19)
+
