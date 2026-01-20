@@ -248,3 +248,5 @@ Update README with usage examples (2026-01-20)
 
 Update dependencies to latest versions (2026-01-20)
 
+Fix minor UI alignment issues (2026-01-20)
+
