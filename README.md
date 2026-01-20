@@ -250,3 +250,5 @@ Update dependencies to latest versions (2026-01-20)
 
 Fix minor UI alignment issues (2026-01-20)
 
+Add input validation for user forms (2026-01-20)
+
