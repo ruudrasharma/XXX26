@@ -252,3 +252,5 @@ Fix minor UI alignment issues (2026-01-20)
 
 Add input validation for user forms (2026-01-20)
 
+Fix edge case in data parser (2026-01-21)
+
