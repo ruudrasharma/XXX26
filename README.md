@@ -5030,3 +5030,5 @@ Implement new feature for report generation (2026-01-22)
 
 Refactor authentication module (2026-01-22)
 
+Add export to CSV functionality (2026-01-22)
+
