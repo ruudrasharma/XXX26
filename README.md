@@ -280,3 +280,5 @@ Update dependencies to latest versions (2026-01-22)
 
 Improve error handling in API client (2026-01-22)
 
+Optimize database query performance (2026-01-22)
+
