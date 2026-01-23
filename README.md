@@ -5034,3 +5034,5 @@ Add export to CSV functionality (2026-01-22)
 
 Update configuration and environment setup (2026-01-23)
 
+Resolve merge conflicts and clean history (2026-01-23)
+
