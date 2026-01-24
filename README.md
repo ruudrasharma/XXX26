@@ -5096,3 +5096,5 @@ Add pagination support (2026-01-24)
 
 Improve search filtering logic (2026-01-24)
 
+Update CI pipeline configuration (2026-01-24)
+
