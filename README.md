@@ -5086,3 +5086,5 @@ Improve error handling in API client (2026-01-24)
 
 Fix bug in date formatting logic (2026-01-24)
 
+Fix timezone handling issues (2026-01-24)
+
