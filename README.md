@@ -13272,3 +13272,5 @@ Fix edge case in data parser (2026-01-24)
 
 Implement new feature for report generation (2026-01-24)
 
+Update README with usage examples (2026-01-24)
+
