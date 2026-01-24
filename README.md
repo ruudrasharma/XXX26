@@ -5092,3 +5092,5 @@ Add type hints and improve readability (2026-01-24)
 
 Update README with usage examples (2026-01-24)
 
+Add pagination support (2026-01-24)
+
