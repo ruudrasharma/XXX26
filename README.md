@@ -5084,3 +5084,5 @@ Fix edge case in data parser (2026-01-24)
 
 Improve error handling in API client (2026-01-24)
 
+Fix bug in date formatting logic (2026-01-24)
+
