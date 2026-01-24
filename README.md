@@ -5094,3 +5094,5 @@ Update README with usage examples (2026-01-24)
 
 Add pagination support (2026-01-24)
 
+Improve search filtering logic (2026-01-24)
+
