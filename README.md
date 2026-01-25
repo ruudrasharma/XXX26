@@ -5108,3 +5108,5 @@ Add type hints and improve readability (2026-01-25)
 
 Update dependencies to latest versions (2026-01-25)
 
+Fix timezone handling issues (2026-01-25)
+
