@@ -5100,3 +5100,5 @@ Update CI pipeline configuration (2026-01-24)
 
 Write documentation for core modules (2026-01-25)
 
+Fix timezone handling issues (2026-01-25)
+
