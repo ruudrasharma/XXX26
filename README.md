@@ -5104,3 +5104,5 @@ Fix timezone handling issues (2026-01-25)
 
 Update README with usage examples (2026-01-25)
 
+Add type hints and improve readability (2026-01-25)
+
