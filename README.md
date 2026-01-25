@@ -5134,3 +5134,5 @@ Improve search filtering logic (2026-01-25)
 
 Fix minor UI alignment issues (2026-01-25)
 
+Add export to CSV functionality (2026-01-25)
+
