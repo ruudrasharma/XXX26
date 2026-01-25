@@ -13300,3 +13300,5 @@ Refactor authentication module (2026-01-25)
 
 Update configuration and environment setup (2026-01-25)
 
+Update README with usage examples (2026-01-25)
+
