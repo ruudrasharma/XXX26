@@ -5102,3 +5102,5 @@ Write documentation for core modules (2026-01-25)
 
 Fix timezone handling issues (2026-01-25)
 
+Update README with usage examples (2026-01-25)
+
