@@ -5186,3 +5186,5 @@ Update CI pipeline configuration (2026-01-26)
 
 Update dependencies to latest versions (2026-01-26)
 
+Fix bug in date formatting logic (2026-01-26)
+
