@@ -330,3 +330,5 @@ Add input validation for user forms (2026-01-26)
 
 Add type hints and improve readability (2026-01-27)
 
+Resolve merge conflicts and clean history (2026-01-27)
+
