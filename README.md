@@ -332,3 +332,5 @@ Add type hints and improve readability (2026-01-27)
 
 Resolve merge conflicts and clean history (2026-01-27)
 
+Add unit tests for utility functions (2026-01-27)
+
