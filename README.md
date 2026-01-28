@@ -346,3 +346,5 @@ Code cleanup and style fixes (2026-01-28)
 
 Fix minor UI alignment issues (2026-01-28)
 
+Add type hints and improve readability (2026-01-28)
+
