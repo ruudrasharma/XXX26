@@ -348,3 +348,5 @@ Fix minor UI alignment issues (2026-01-28)
 
 Add type hints and improve readability (2026-01-28)
 
+Update dependencies to latest versions (2026-01-28)
+
