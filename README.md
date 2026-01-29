@@ -366,3 +366,5 @@ Update README with usage examples (2026-01-29)
 
 Improve logging and monitoring (2026-01-29)
 
+Fix minor UI alignment issues (2026-01-29)
+
