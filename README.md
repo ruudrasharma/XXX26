@@ -372,3 +372,5 @@ Add type hints and improve readability (2026-01-30)
 
 Update README with usage examples (2026-01-30)
 
+Resolve merge conflicts and clean history (2026-01-30)
+
