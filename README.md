@@ -370,3 +370,5 @@ Fix minor UI alignment issues (2026-01-29)
 
 Add type hints and improve readability (2026-01-30)
 
+Update README with usage examples (2026-01-30)
+
