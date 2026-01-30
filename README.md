@@ -380,3 +380,5 @@ Optimize database query performance (2026-01-30)
 
 Code cleanup and style fixes (2026-01-30)
 
+Resolve merge conflicts and clean history (2026-01-30)
+
