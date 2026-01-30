@@ -5262,3 +5262,5 @@ Improve error handling in API client (2026-01-30)
 
 Add pagination support (2026-01-30)
 
+Resolve merge conflicts and clean history (2026-01-30)
+
