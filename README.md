@@ -5250,3 +5250,5 @@ Fix bug in date formatting logic (2026-01-30)
 
 Optimize database query performance (2026-01-30)
 
+Add export to CSV functionality (2026-01-30)
+
