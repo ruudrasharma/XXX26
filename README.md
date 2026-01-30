@@ -5246,3 +5246,5 @@ Update dependencies to latest versions (2026-01-30)
 
 Improve search filtering logic (2026-01-30)
 
+Fix bug in date formatting logic (2026-01-30)
+
