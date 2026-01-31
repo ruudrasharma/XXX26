@@ -386,3 +386,5 @@ Refactor authentication module (2026-01-30)
 
 Improve logging and monitoring (2026-01-31)
 
+Improve error handling in API client (2026-01-31)
+
