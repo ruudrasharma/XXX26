@@ -5296,3 +5296,5 @@ Add unit tests for utility functions (2026-01-31)
 
 Update CI pipeline configuration (2026-01-31)
 
+Update README with usage examples (2026-01-31)
+
