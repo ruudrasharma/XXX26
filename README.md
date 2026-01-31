@@ -5318,3 +5318,5 @@ Fix edge case in data parser (2026-01-31)
 
 Update dependencies to latest versions (2026-01-31)
 
+Improve search filtering logic (2026-01-31)
+
