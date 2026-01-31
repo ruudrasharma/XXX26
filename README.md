@@ -5280,3 +5280,5 @@ Fix minor UI alignment issues (2026-01-31)
 
 Update dependencies to latest versions (2026-01-31)
 
+Resolve merge conflicts and clean history (2026-01-31)
+
