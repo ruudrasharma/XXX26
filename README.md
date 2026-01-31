@@ -392,3 +392,5 @@ Refactor legacy code to use modern patterns (2026-01-31)
 
 Update README with usage examples (2026-01-31)
 
+Fix minor UI alignment issues (2026-01-31)
+
