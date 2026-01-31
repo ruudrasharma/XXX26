@@ -5312,3 +5312,5 @@ Resolve merge conflicts and clean history (2026-01-31)
 
 Improve search filtering logic (2026-01-31)
 
+Add export to CSV functionality (2026-01-31)
+
