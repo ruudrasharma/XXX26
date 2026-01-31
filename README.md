@@ -5298,3 +5298,5 @@ Update CI pipeline configuration (2026-01-31)
 
 Update README with usage examples (2026-01-31)
 
+Improve error handling in API client (2026-01-31)
+
