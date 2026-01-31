@@ -390,3 +390,5 @@ Improve error handling in API client (2026-01-31)
 
 Refactor legacy code to use modern patterns (2026-01-31)
 
+Update README with usage examples (2026-01-31)
+
