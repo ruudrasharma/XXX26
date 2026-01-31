@@ -394,3 +394,5 @@ Update README with usage examples (2026-01-31)
 
 Fix minor UI alignment issues (2026-01-31)
 
+Resolve merge conflicts and clean history (2026-01-31)
+
