@@ -406,3 +406,5 @@ Update dependencies to latest versions (2026-01-31)
 
 Optimize database query performance (2026-01-31)
 
+Add input validation for user forms (2026-01-31)
+
