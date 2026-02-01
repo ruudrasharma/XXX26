@@ -13442,3 +13442,5 @@ Update configuration and environment setup (2026-02-01)
 
 Fix bug in date formatting logic (2026-02-01)
 
+Improve error handling in API client (2026-02-01)
+
