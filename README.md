@@ -5352,3 +5352,5 @@ Resolve merge conflicts and clean history (2026-02-01)
 
 Update README with usage examples (2026-02-01)
 
+Fix bug in date formatting logic (2026-02-01)
+
