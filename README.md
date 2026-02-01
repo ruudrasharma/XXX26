@@ -5356,3 +5356,5 @@ Fix bug in date formatting logic (2026-02-01)
 
 Add type hints and improve readability (2026-02-01)
 
+Add export to CSV functionality (2026-02-01)
+
