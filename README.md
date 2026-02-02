@@ -16136,3 +16136,5 @@ Code cleanup and style fixes (2026-02-02)
 
 Write documentation for core modules (2026-02-02)
 
+Improve error handling in API client (2026-02-02)
+
