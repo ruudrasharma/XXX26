@@ -16134,3 +16134,5 @@ Update configuration and environment setup (2026-02-02)
 
 Code cleanup and style fixes (2026-02-02)
 
+Write documentation for core modules (2026-02-02)
+
