@@ -5374,3 +5374,5 @@ Code cleanup and style fixes (2026-02-02)
 
 Update CI pipeline configuration (2026-02-02)
 
+Add export to CSV functionality (2026-02-02)
+
