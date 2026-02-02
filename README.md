@@ -5376,3 +5376,5 @@ Update CI pipeline configuration (2026-02-02)
 
 Add export to CSV functionality (2026-02-02)
 
+Add input validation for user forms (2026-02-02)
+
