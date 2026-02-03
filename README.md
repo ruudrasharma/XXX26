@@ -13460,3 +13460,5 @@ Improve error handling in API client (2026-02-03)
 
 Fix minor UI alignment issues (2026-02-03)
 
+Code cleanup and style fixes (2026-02-03)
+
