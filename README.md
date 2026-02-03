@@ -16144,3 +16144,5 @@ Code cleanup and style fixes (2026-02-03)
 
 Update README with usage examples (2026-02-03)
 
+Write documentation for core modules (2026-02-03)
+
