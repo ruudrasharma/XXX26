@@ -5396,3 +5396,5 @@ Improve error handling in API client (2026-02-02)
 
 Improve error handling in API client (2026-02-03)
 
+Improve search filtering logic (2026-02-03)
+
