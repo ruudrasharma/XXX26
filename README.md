@@ -5414,3 +5414,5 @@ Update configuration and environment setup (2026-02-04)
 
 Add export to CSV functionality (2026-02-04)
 
+Improve search filtering logic (2026-02-04)
+
