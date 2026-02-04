@@ -5420,3 +5420,5 @@ Add input validation for user forms (2026-02-04)
 
 Fix timezone handling issues (2026-02-04)
 
+Add export to CSV functionality (2026-02-04)
+
