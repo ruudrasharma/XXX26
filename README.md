@@ -16160,3 +16160,5 @@ Fix minor UI alignment issues (2026-02-04)
 
 Update README with usage examples (2026-02-05)
 
+Add type hints and improve readability (2026-02-05)
+
