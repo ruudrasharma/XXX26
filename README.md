@@ -5452,3 +5452,5 @@ Improve search filtering logic (2026-02-05)
 
 Add unit tests for utility functions (2026-02-05)
 
+Fix bug in date formatting logic (2026-02-05)
+
