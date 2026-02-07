@@ -472,3 +472,5 @@ Fix bug in date formatting logic (2026-02-06)
 
 Fix edge case in data parser (2026-02-06)
 
+Improve error handling in API client (2026-02-07)
+
