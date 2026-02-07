@@ -5472,3 +5472,5 @@ Update README with usage examples (2026-02-07)
 
 Refactor authentication module (2026-02-07)
 
+Add input validation for user forms (2026-02-07)
+
