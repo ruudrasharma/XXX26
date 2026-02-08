@@ -496,3 +496,5 @@ Implement new feature for report generation (2026-02-08)
 
 Refactor authentication module (2026-02-08)
 
+Improve error handling in API client (2026-02-08)
+
