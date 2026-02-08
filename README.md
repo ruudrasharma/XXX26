@@ -13550,3 +13550,5 @@ Update README with usage examples (2026-02-08)
 
 Update configuration and environment setup (2026-02-08)
 
+Improve error handling in API client (2026-02-08)
+
