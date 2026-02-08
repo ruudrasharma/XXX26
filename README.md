@@ -5518,3 +5518,5 @@ Fix edge case in data parser (2026-02-08)
 
 Update CI pipeline configuration (2026-02-08)
 
+Add pagination support (2026-02-08)
+
