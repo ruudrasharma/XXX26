@@ -5482,3 +5482,5 @@ Add input validation for user forms (2026-02-08)
 
 Add pagination support (2026-02-08)
 
+Write documentation for core modules (2026-02-08)
+
