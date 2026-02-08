@@ -5490,3 +5490,5 @@ Update configuration and environment setup (2026-02-08)
 
 Update dependencies to latest versions (2026-02-08)
 
+Resolve merge conflicts and clean history (2026-02-08)
+
