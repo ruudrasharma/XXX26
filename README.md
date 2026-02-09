@@ -504,3 +504,5 @@ Update README with usage examples (2026-02-09)
 
 Refactor legacy code to use modern patterns (2026-02-09)
 
+Fix minor UI alignment issues (2026-02-09)
+
