@@ -500,3 +500,5 @@ Improve error handling in API client (2026-02-08)
 
 Improve error handling in API client (2026-02-09)
 
+Update README with usage examples (2026-02-09)
+
