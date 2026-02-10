@@ -13578,3 +13578,5 @@ Refactor legacy code to use modern patterns (2026-02-10)
 
 Refactor legacy code to use modern patterns (2026-02-10)
 
+Resolve merge conflicts and clean history (2026-02-10)
+
