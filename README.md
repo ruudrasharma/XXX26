@@ -518,3 +518,5 @@ Update README with usage examples (2026-02-10)
 
 Improve error handling in API client (2026-02-10)
 
+Fix edge case in data parser (2026-02-10)
+
