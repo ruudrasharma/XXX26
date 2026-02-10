@@ -528,3 +528,5 @@ Update dependencies to latest versions (2026-02-10)
 
 Code cleanup and style fixes (2026-02-10)
 
+Add input validation for user forms (2026-02-10)
+
