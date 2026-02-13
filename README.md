@@ -5588,3 +5588,5 @@ Code cleanup and style fixes (2026-02-13)
 
 Add type hints and improve readability (2026-02-13)
 
+Add export to CSV functionality (2026-02-13)
+
