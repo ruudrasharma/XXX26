@@ -548,3 +548,5 @@ Fix edge case in data parser (2026-02-12)
 
 Improve error handling in API client (2026-02-12)
 
+Write documentation for core modules (2026-02-13)
+
