@@ -16244,3 +16244,5 @@ Refactor authentication module (2026-02-13)
 
 Update README with usage examples (2026-02-14)
 
+Improve error handling in API client (2026-02-14)
+
