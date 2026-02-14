@@ -5600,3 +5600,5 @@ Update dependencies to latest versions (2026-02-13)
 
 Implement new feature for report generation (2026-02-13)
 
+Add export to CSV functionality (2026-02-14)
+
