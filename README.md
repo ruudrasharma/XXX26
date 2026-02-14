@@ -582,3 +582,5 @@ Update dependencies to latest versions (2026-02-14)
 
 Update README with usage examples (2026-02-14)
 
+Improve error handling in API client (2026-02-14)
+
