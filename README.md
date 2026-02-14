@@ -5612,3 +5612,5 @@ Resolve merge conflicts and clean history (2026-02-14)
 
 Update CI pipeline configuration (2026-02-14)
 
+Update configuration and environment setup (2026-02-14)
+
