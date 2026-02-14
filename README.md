@@ -5602,3 +5602,5 @@ Implement new feature for report generation (2026-02-13)
 
 Add export to CSV functionality (2026-02-14)
 
+Fix bug in date formatting logic (2026-02-14)
+
