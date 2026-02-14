@@ -13638,3 +13638,5 @@ Update README with usage examples (2026-02-14)
 
 Update README with usage examples (2026-02-14)
 
+Add type hints and improve readability (2026-02-14)
+
