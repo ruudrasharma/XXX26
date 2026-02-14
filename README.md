@@ -5620,3 +5620,5 @@ Optimize database query performance (2026-02-14)
 
 Fix edge case in data parser (2026-02-14)
 
+Improve search filtering logic (2026-02-14)
+
