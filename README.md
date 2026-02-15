@@ -604,3 +604,5 @@ Implement new feature for report generation (2026-02-15)
 
 Refactor authentication module (2026-02-15)
 
+Update README with usage examples (2026-02-15)
+
