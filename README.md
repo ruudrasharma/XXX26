@@ -606,3 +606,5 @@ Refactor authentication module (2026-02-15)
 
 Update README with usage examples (2026-02-15)
 
+Resolve merge conflicts and clean history (2026-02-15)
+
