@@ -594,3 +594,5 @@ Resolve merge conflicts and clean history (2026-02-15)
 
 Update configuration and environment setup (2026-02-15)
 
+Fix minor UI alignment issues (2026-02-15)
+
