@@ -5650,3 +5650,5 @@ Code cleanup and style fixes (2026-02-15)
 
 Fix timezone handling issues (2026-02-15)
 
+Update README with usage examples (2026-02-15)
+
