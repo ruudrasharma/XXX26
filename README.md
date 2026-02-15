@@ -5654,3 +5654,5 @@ Update README with usage examples (2026-02-15)
 
 Add pagination support (2026-02-15)
 
+Improve logging and monitoring (2026-02-15)
+
