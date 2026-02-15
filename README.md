@@ -13650,3 +13650,5 @@ Fix edge case in data parser (2026-02-14)
 
 Improve logging and monitoring (2026-02-14)
 
+Fix minor UI alignment issues (2026-02-15)
+
