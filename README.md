@@ -5662,3 +5662,5 @@ Fix bug in date formatting logic (2026-02-15)
 
 Add export to CSV functionality (2026-02-16)
 
+Update dependencies to latest versions (2026-02-16)
+
