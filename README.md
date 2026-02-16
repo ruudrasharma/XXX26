@@ -5660,3 +5660,5 @@ Write documentation for core modules (2026-02-15)
 
 Fix bug in date formatting logic (2026-02-15)
 
+Add export to CSV functionality (2026-02-16)
+
