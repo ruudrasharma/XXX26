@@ -16268,3 +16268,5 @@ Update dependencies to latest versions (2026-02-16)
 
 Implement caching layer for frequent calls (2026-02-16)
 
+Update README with usage examples (2026-02-16)
+
