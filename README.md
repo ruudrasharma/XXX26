@@ -614,3 +614,5 @@ Update README with usage examples (2026-02-16)
 
 Refactor legacy code to use modern patterns (2026-02-16)
 
+Update dependencies to latest versions (2026-02-16)
+
