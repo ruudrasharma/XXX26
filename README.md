@@ -16272,3 +16272,5 @@ Update README with usage examples (2026-02-16)
 
 Improve logging and monitoring (2026-02-17)
 
+Fix bug in date formatting logic (2026-02-17)
+
