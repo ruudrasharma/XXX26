@@ -638,3 +638,5 @@ Fix edge case in data parser (2026-02-18)
 
 Improve error handling in API client (2026-02-18)
 
+Update dependencies to latest versions (2026-02-18)
+
