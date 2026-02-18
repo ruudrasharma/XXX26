@@ -5680,3 +5680,5 @@ Improve error handling in API client (2026-02-17)
 
 Update configuration and environment setup (2026-02-18)
 
+Improve search filtering logic (2026-02-18)
+
