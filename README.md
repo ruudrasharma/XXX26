@@ -16286,3 +16286,5 @@ Implement caching layer for frequent calls (2026-02-18)
 
 Fix bug in date formatting logic (2026-02-18)
 
+Improve error handling in API client (2026-02-18)
+
