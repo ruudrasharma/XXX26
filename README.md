@@ -5700,3 +5700,5 @@ Improve logging and monitoring (2026-02-20)
 
 Fix minor UI alignment issues (2026-02-20)
 
+Add export to CSV functionality (2026-02-20)
+
