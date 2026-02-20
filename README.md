@@ -5704,3 +5704,5 @@ Add export to CSV functionality (2026-02-20)
 
 Update CI pipeline configuration (2026-02-20)
 
+Write documentation for core modules (2026-02-20)
+
