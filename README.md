@@ -664,3 +664,5 @@ Handle edge cases in file processing (2026-02-19)
 
 Fix minor UI alignment issues (2026-02-19)
 
+Update README with usage examples (2026-02-21)
+
