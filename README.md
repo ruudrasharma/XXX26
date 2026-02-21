@@ -5734,3 +5734,5 @@ Refactor legacy code to use modern patterns (2026-02-21)
 
 Implement caching layer for frequent calls (2026-02-21)
 
+Add export to CSV functionality (2026-02-21)
+
