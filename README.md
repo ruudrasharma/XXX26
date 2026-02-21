@@ -5744,3 +5744,5 @@ Fix minor UI alignment issues (2026-02-21)
 
 Update README with usage examples (2026-02-21)
 
+Optimize database query performance (2026-02-21)
+
