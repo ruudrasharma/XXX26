@@ -5776,3 +5776,5 @@ Code cleanup and style fixes (2026-02-21)
 
 Add unit tests for utility functions (2026-02-21)
 
+Fix timezone handling issues (2026-02-21)
+
