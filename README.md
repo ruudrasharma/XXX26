@@ -688,3 +688,5 @@ Implement caching layer for frequent calls (2026-02-21)
 
 Write documentation for core modules (2026-02-21)
 
+Add unit tests for utility functions (2026-02-21)
+
