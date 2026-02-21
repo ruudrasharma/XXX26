@@ -5784,3 +5784,5 @@ Fix edge case in data parser (2026-02-21)
 
 Update README with usage examples (2026-02-21)
 
+Fix bug in date formatting logic (2026-02-21)
+
