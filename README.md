@@ -5746,3 +5746,5 @@ Update README with usage examples (2026-02-21)
 
 Optimize database query performance (2026-02-21)
 
+Resolve merge conflicts and clean history (2026-02-21)
+
