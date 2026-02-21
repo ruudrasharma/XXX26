@@ -5758,3 +5758,5 @@ Update CI pipeline configuration (2026-02-21)
 
 Handle edge cases in file processing (2026-02-21)
 
+Write documentation for core modules (2026-02-21)
+
