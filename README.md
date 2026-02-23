@@ -712,3 +712,5 @@ Add unit tests for utility functions (2026-02-23)
 
 Refactor legacy code to use modern patterns (2026-02-23)
 
+Update README with usage examples (2026-02-23)
+
