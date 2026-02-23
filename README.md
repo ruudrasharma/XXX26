@@ -13798,3 +13798,5 @@ Add type hints and improve readability (2026-02-23)
 
 Handle edge cases in file processing (2026-02-23)
 
+Fix minor UI alignment issues (2026-02-23)
+
