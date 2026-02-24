@@ -728,3 +728,5 @@ Add type hints and improve readability (2026-02-24)
 
 Update dependencies to latest versions (2026-02-24)
 
+Fix edge case in data parser (2026-02-24)
+
