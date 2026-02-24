@@ -5884,3 +5884,5 @@ Update CI pipeline configuration (2026-02-23)
 
 Update configuration and environment setup (2026-02-24)
 
+Update README with usage examples (2026-02-24)
+
