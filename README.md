@@ -730,3 +730,5 @@ Update dependencies to latest versions (2026-02-24)
 
 Fix edge case in data parser (2026-02-24)
 
+Update README with usage examples (2026-02-25)
+
