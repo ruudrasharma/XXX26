@@ -5902,3 +5902,5 @@ Fix timezone handling issues (2026-02-25)
 
 Add export to CSV functionality (2026-02-25)
 
+Fix bug in date formatting logic (2026-02-25)
+
