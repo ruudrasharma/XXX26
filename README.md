@@ -760,3 +760,5 @@ Add input validation for user forms (2026-02-28)
 
 Improve error handling in API client (2026-02-28)
 
+Write documentation for core modules (2026-02-28)
+
