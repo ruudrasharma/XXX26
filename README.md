@@ -5934,3 +5934,5 @@ Add pagination support (2026-02-27)
 
 Update README with usage examples (2026-02-27)
 
+Write documentation for core modules (2026-02-28)
+
