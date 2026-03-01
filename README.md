@@ -13904,3 +13904,5 @@ Update README with usage examples (2026-03-01)
 
 Add type hints and improve readability (2026-03-01)
 
+Improve error handling in API client (2026-03-01)
+
