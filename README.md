@@ -794,3 +794,5 @@ Implement new feature for report generation (2026-03-01)
 
 Update configuration and environment setup (2026-03-01)
 
+Update README with usage examples (2026-03-01)
+
