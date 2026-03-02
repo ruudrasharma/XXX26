@@ -806,3 +806,5 @@ Fix minor UI alignment issues (2026-03-02)
 
 Optimize database query performance (2026-03-02)
 
+Improve error handling in API client (2026-03-02)
+
