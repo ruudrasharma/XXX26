@@ -13924,3 +13924,5 @@ Update dependencies to latest versions (2026-03-02)
 
 Fix minor UI alignment issues (2026-03-02)
 
+Resolve merge conflicts and clean history (2026-03-02)
+
