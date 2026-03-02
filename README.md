@@ -6004,3 +6004,5 @@ Refactor legacy code to use modern patterns (2026-03-02)
 
 Fix edge case in data parser (2026-03-02)
 
+Update README with usage examples (2026-03-02)
+
