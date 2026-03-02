@@ -5984,3 +5984,5 @@ Update dependencies to latest versions (2026-03-02)
 
 Fix edge case in data parser (2026-03-02)
 
+Write documentation for core modules (2026-03-02)
+
