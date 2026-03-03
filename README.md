@@ -13952,3 +13952,5 @@ Fix bug in date formatting logic (2026-03-03)
 
 Implement new feature for report generation (2026-03-03)
 
+Update README with usage examples (2026-03-03)
+
