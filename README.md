@@ -6012,3 +6012,5 @@ Improve logging and monitoring (2026-03-02)
 
 Refactor legacy code to use modern patterns (2026-03-04)
 
+Write documentation for core modules (2026-03-04)
+
