@@ -6072,3 +6072,5 @@ Add export to CSV functionality (2026-03-06)
 
 Resolve merge conflicts and clean history (2026-03-06)
 
+Improve error handling in API client (2026-03-06)
+
