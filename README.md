@@ -6066,3 +6066,5 @@ Resolve merge conflicts and clean history (2026-03-06)
 
 Update README with usage examples (2026-03-06)
 
+Add unit tests for utility functions (2026-03-06)
+
