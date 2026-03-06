@@ -13972,3 +13972,5 @@ Fix minor UI alignment issues (2026-03-04)
 
 Code cleanup and style fixes (2026-03-04)
 
+Add input validation for user forms (2026-03-06)
+
