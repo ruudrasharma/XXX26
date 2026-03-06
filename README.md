@@ -836,3 +836,5 @@ Update README with usage examples (2026-03-04)
 
 Fix minor UI alignment issues (2026-03-06)
 
+Update configuration and environment setup (2026-03-06)
+
