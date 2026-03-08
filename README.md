@@ -6154,3 +6154,5 @@ Update README with usage examples (2026-03-08)
 
 Improve search filtering logic (2026-03-08)
 
+Add type hints and improve readability (2026-03-08)
+
