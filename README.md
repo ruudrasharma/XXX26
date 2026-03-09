@@ -890,3 +890,5 @@ Write documentation for core modules (2026-03-09)
 
 Implement new feature for report generation (2026-03-09)
 
+Update README with usage examples (2026-03-09)
+
