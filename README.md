@@ -6178,3 +6178,5 @@ Add input validation for user forms (2026-03-11)
 
 Improve logging and monitoring (2026-03-11)
 
+Add export to CSV functionality (2026-03-11)
+
