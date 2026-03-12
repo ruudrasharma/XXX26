@@ -6188,3 +6188,5 @@ Update dependencies to latest versions (2026-03-12)
 
 Add pagination support (2026-03-12)
 
+Add type hints and improve readability (2026-03-12)
+
