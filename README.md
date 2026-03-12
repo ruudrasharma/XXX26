@@ -924,3 +924,5 @@ Resolve merge conflicts and clean history (2026-03-11)
 
 Update configuration and environment setup (2026-03-12)
 
+Update README with usage examples (2026-03-12)
+
