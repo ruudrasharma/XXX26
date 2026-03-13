@@ -6226,3 +6226,5 @@ Improve search filtering logic (2026-03-13)
 
 Fix timezone handling issues (2026-03-13)
 
+Resolve merge conflicts and clean history (2026-03-13)
+
