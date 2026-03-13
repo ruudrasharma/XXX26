@@ -6224,3 +6224,5 @@ Add export to CSV functionality (2026-03-12)
 
 Improve search filtering logic (2026-03-13)
 
+Fix timezone handling issues (2026-03-13)
+
