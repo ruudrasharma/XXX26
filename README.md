@@ -6222,3 +6222,5 @@ Improve error handling in API client (2026-03-12)
 
 Add export to CSV functionality (2026-03-12)
 
+Improve search filtering logic (2026-03-13)
+
