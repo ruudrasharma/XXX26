@@ -6238,3 +6238,5 @@ Update README with usage examples (2026-03-14)
 
 Improve search filtering logic (2026-03-14)
 
+Fix edge case in data parser (2026-03-14)
+
