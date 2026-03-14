@@ -6262,3 +6262,5 @@ Update README with usage examples (2026-03-14)
 
 Add export to CSV functionality (2026-03-14)
 
+Handle edge cases in file processing (2026-03-14)
+
