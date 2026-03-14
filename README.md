@@ -6258,3 +6258,5 @@ Write documentation for core modules (2026-03-14)
 
 Add input validation for user forms (2026-03-14)
 
+Update README with usage examples (2026-03-14)
+
