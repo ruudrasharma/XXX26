@@ -6286,3 +6286,5 @@ Update configuration and environment setup (2026-03-15)
 
 Add export to CSV functionality (2026-03-15)
 
+Improve error handling in API client (2026-03-15)
+
