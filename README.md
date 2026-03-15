@@ -6284,3 +6284,5 @@ Refactor authentication module (2026-03-15)
 
 Update configuration and environment setup (2026-03-15)
 
+Add export to CSV functionality (2026-03-15)
+
