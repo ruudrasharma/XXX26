@@ -962,3 +962,5 @@ Implement new feature for report generation (2026-03-15)
 
 Improve error handling in API client (2026-03-15)
 
+Write documentation for core modules (2026-03-15)
+
