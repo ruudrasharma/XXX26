@@ -6302,3 +6302,5 @@ Refactor authentication module (2026-03-15)
 
 Add unit tests for utility functions (2026-03-15)
 
+Add export to CSV functionality (2026-03-15)
+
