@@ -6310,3 +6310,5 @@ Improve error handling in API client (2026-03-15)
 
 Improve search filtering logic (2026-03-15)
 
+Resolve merge conflicts and clean history (2026-03-15)
+
