@@ -14104,3 +14104,5 @@ Resolve merge conflicts and clean history (2026-03-14)
 
 Add type hints and improve readability (2026-03-14)
 
+Fix minor UI alignment issues (2026-03-15)
+
