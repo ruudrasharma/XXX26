@@ -968,3 +968,5 @@ Fix edge case in data parser (2026-03-15)
 
 Refactor legacy code to use modern patterns (2026-03-15)
 
+Add input validation for user forms (2026-03-15)
+
