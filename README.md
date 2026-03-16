@@ -974,3 +974,5 @@ Improve logging and monitoring (2026-03-16)
 
 Update README with usage examples (2026-03-16)
 
+Write documentation for core modules (2026-03-16)
+
