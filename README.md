@@ -980,3 +980,5 @@ Fix bug in date formatting logic (2026-03-16)
 
 Update README with usage examples (2026-03-16)
 
+Update configuration and environment setup (2026-03-16)
+
