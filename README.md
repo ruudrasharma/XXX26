@@ -6326,3 +6326,5 @@ Code cleanup and style fixes (2026-03-16)
 
 Update configuration and environment setup (2026-03-16)
 
+Add export to CSV functionality (2026-03-17)
+
