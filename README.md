@@ -986,3 +986,5 @@ Code cleanup and style fixes (2026-03-17)
 
 Fix minor UI alignment issues (2026-03-17)
 
+Add input validation for user forms (2026-03-17)
+
