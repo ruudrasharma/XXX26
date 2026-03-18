@@ -6352,3 +6352,5 @@ Resolve merge conflicts and clean history (2026-03-18)
 
 Fix bug in date formatting logic (2026-03-18)
 
+Improve search filtering logic (2026-03-18)
+
