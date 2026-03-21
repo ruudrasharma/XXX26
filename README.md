@@ -1038,3 +1038,5 @@ Update README with usage examples (2026-03-20)
 
 Update configuration and environment setup (2026-03-20)
 
+Fix bug in date formatting logic (2026-03-21)
+
