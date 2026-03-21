@@ -1050,3 +1050,5 @@ Improve error handling in API client (2026-03-21)
 
 Add unit tests for utility functions (2026-03-21)
 
+Update README with usage examples (2026-03-21)
+
