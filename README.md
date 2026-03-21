@@ -1044,3 +1044,5 @@ Improve error handling in API client (2026-03-21)
 
 Refactor authentication module (2026-03-21)
 
+Fix minor UI alignment issues (2026-03-21)
+
