@@ -6396,3 +6396,5 @@ Optimize database query performance (2026-03-21)
 
 Update README with usage examples (2026-03-21)
 
+Write documentation for core modules (2026-03-21)
+
