@@ -6406,3 +6406,5 @@ Improve logging and monitoring (2026-03-22)
 
 Resolve merge conflicts and clean history (2026-03-22)
 
+Add export to CSV functionality (2026-03-22)
+
