@@ -14228,3 +14228,5 @@ Add type hints and improve readability (2026-03-22)
 
 Code cleanup and style fixes (2026-03-22)
 
+Update README with usage examples (2026-03-22)
+
