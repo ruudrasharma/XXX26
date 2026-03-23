@@ -1086,3 +1086,5 @@ Fix minor UI alignment issues (2026-03-23)
 
 Fix bug in date formatting logic (2026-03-23)
 
+Add input validation for user forms (2026-03-23)
+
