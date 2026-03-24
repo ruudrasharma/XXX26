@@ -6450,3 +6450,5 @@ Update README with usage examples (2026-03-24)
 
 Fix timezone handling issues (2026-03-24)
 
+Implement caching layer for frequent calls (2026-03-24)
+
