@@ -6432,3 +6432,5 @@ Fix bug in date formatting logic (2026-03-24)
 
 Improve error handling in API client (2026-03-24)
 
+Update README with usage examples (2026-03-24)
+
