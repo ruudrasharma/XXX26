@@ -6426,3 +6426,5 @@ Implement caching layer for frequent calls (2026-03-24)
 
 Add export to CSV functionality (2026-03-24)
 
+Fix minor UI alignment issues (2026-03-24)
+
