@@ -1092,3 +1092,5 @@ Code cleanup and style fixes (2026-03-24)
 
 Fix edge case in data parser (2026-03-24)
 
+Resolve merge conflicts and clean history (2026-03-24)
+
