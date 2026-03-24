@@ -6424,3 +6424,5 @@ Update configuration and environment setup (2026-03-23)
 
 Implement caching layer for frequent calls (2026-03-24)
 
+Add export to CSV functionality (2026-03-24)
+
