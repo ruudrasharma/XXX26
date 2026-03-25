@@ -6454,3 +6454,5 @@ Implement caching layer for frequent calls (2026-03-24)
 
 Code cleanup and style fixes (2026-03-24)
 
+Improve error handling in API client (2026-03-25)
+
