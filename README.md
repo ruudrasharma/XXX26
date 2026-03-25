@@ -14264,3 +14264,5 @@ Fix edge case in data parser (2026-03-25)
 
 Improve error handling in API client (2026-03-25)
 
+Add input validation for user forms (2026-03-25)
+
