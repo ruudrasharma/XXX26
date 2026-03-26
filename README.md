@@ -6464,3 +6464,5 @@ Handle edge cases in file processing (2026-03-25)
 
 Improve search filtering logic (2026-03-26)
 
+Update README with usage examples (2026-03-26)
+
