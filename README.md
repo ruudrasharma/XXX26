@@ -6476,3 +6476,5 @@ Update CI pipeline configuration (2026-03-27)
 
 Update README with usage examples (2026-03-27)
 
+Update configuration and environment setup (2026-03-27)
+
