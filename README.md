@@ -6486,3 +6486,5 @@ Update README with usage examples (2026-03-27)
 
 Implement caching layer for frequent calls (2026-03-27)
 
+Optimize database query performance (2026-03-27)
+
