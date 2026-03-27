@@ -6492,3 +6492,5 @@ Fix timezone handling issues (2026-03-27)
 
 Fix edge case in data parser (2026-03-27)
 
+Fix bug in date formatting logic (2026-03-27)
+
