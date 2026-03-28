@@ -1108,3 +1108,5 @@ Add type hints and improve readability (2026-03-27)
 
 Optimize database query performance (2026-03-27)
 
+Improve error handling in API client (2026-03-28)
+
