@@ -14294,3 +14294,5 @@ Update configuration and environment setup (2026-03-28)
 
 Update dependencies to latest versions (2026-03-28)
 
+Improve error handling in API client (2026-03-28)
+
