@@ -1146,3 +1146,5 @@ Code cleanup and style fixes (2026-03-29)
 
 Fix bug in date formatting logic (2026-03-29)
 
+Fix minor UI alignment issues (2026-03-29)
+
