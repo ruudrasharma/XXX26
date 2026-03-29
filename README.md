@@ -6550,3 +6550,5 @@ Resolve merge conflicts and clean history (2026-03-29)
 
 Refactor authentication module (2026-03-29)
 
+Update README with usage examples (2026-03-29)
+
