@@ -6570,3 +6570,5 @@ Refactor legacy code to use modern patterns (2026-03-30)
 
 Improve search filtering logic (2026-03-30)
 
+Write documentation for core modules (2026-03-30)
+
