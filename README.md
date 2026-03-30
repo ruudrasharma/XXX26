@@ -6564,3 +6564,5 @@ Implement new feature for report generation (2026-03-29)
 
 Resolve merge conflicts and clean history (2026-03-29)
 
+Fix timezone handling issues (2026-03-30)
+
