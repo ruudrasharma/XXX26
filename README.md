@@ -6622,3 +6622,5 @@ Improve search filtering logic (2026-03-31)
 
 Update dependencies to latest versions (2026-03-31)
 
+Fix timezone handling issues (2026-03-31)
+
