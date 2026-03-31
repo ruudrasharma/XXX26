@@ -1162,3 +1162,5 @@ Resolve merge conflicts and clean history (2026-03-31)
 
 Fix bug in date formatting logic (2026-03-31)
 
+Improve error handling in API client (2026-03-31)
+
