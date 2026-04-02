@@ -1188,3 +1188,5 @@ Refactor legacy code to use modern patterns (2026-04-01)
 
 Refactor authentication module (2026-04-01)
 
+Improve error handling in API client (2026-04-02)
+
