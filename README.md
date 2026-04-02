@@ -1190,3 +1190,5 @@ Refactor authentication module (2026-04-01)
 
 Improve error handling in API client (2026-04-02)
 
+Update README with usage examples (2026-04-02)
+
