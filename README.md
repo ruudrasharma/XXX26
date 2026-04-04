@@ -14408,3 +14408,5 @@ Code cleanup and style fixes (2026-04-04)
 
 Implement caching layer for frequent calls (2026-04-04)
 
+Update README with usage examples (2026-04-04)
+
