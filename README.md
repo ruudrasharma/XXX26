@@ -6690,3 +6690,5 @@ Update dependencies to latest versions (2026-04-04)
 
 Add unit tests for utility functions (2026-04-04)
 
+Update README with usage examples (2026-04-04)
+
