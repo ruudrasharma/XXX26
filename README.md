@@ -1242,3 +1242,5 @@ Refactor authentication module (2026-04-05)
 
 Write documentation for core modules (2026-04-05)
 
+Implement caching layer for frequent calls (2026-04-05)
+
