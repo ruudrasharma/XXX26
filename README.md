@@ -1240,3 +1240,5 @@ Update dependencies to latest versions (2026-04-05)
 
 Refactor authentication module (2026-04-05)
 
+Write documentation for core modules (2026-04-05)
+
