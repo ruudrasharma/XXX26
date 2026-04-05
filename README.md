@@ -6724,3 +6724,5 @@ Update README with usage examples (2026-04-04)
 
 Add pagination support (2026-04-04)
 
+Add input validation for user forms (2026-04-05)
+
