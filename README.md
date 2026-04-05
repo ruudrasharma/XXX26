@@ -6728,3 +6728,5 @@ Add input validation for user forms (2026-04-05)
 
 Add export to CSV functionality (2026-04-05)
 
+Improve search filtering logic (2026-04-05)
+
