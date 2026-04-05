@@ -6726,3 +6726,5 @@ Add pagination support (2026-04-04)
 
 Add input validation for user forms (2026-04-05)
 
+Add export to CSV functionality (2026-04-05)
+
