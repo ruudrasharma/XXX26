@@ -6740,3 +6740,5 @@ Update configuration and environment setup (2026-04-05)
 
 Fix timezone handling issues (2026-04-05)
 
+Improve search filtering logic (2026-04-05)
+
