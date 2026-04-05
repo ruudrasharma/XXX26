@@ -6746,3 +6746,5 @@ Add export to CSV functionality (2026-04-05)
 
 Code cleanup and style fixes (2026-04-05)
 
+Improve error handling in API client (2026-04-05)
+
