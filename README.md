@@ -6764,3 +6764,5 @@ Refactor legacy code to use modern patterns (2026-04-06)
 
 Improve search filtering logic (2026-04-06)
 
+Add export to CSV functionality (2026-04-06)
+
