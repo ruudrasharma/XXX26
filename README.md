@@ -6778,3 +6778,5 @@ Update dependencies to latest versions (2026-04-07)
 
 Improve search filtering logic (2026-04-07)
 
+Write documentation for core modules (2026-04-07)
+
