@@ -6776,3 +6776,5 @@ Add type hints and improve readability (2026-04-07)
 
 Update dependencies to latest versions (2026-04-07)
 
+Improve search filtering logic (2026-04-07)
+
