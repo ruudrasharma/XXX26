@@ -1268,3 +1268,5 @@ Refactor legacy code to use modern patterns (2026-04-07)
 
 Add unit tests for utility functions (2026-04-07)
 
+Write documentation for core modules (2026-04-08)
+
