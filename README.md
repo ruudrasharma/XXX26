@@ -1280,3 +1280,5 @@ Refactor legacy code to use modern patterns (2026-04-08)
 
 Code cleanup and style fixes (2026-04-08)
 
+Update README with usage examples (2026-04-08)
+
