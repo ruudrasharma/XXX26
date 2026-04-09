@@ -6798,3 +6798,5 @@ Update dependencies to latest versions (2026-04-09)
 
 Update README with usage examples (2026-04-09)
 
+Add type hints and improve readability (2026-04-09)
+
