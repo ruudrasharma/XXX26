@@ -6796,3 +6796,5 @@ Optimize database query performance (2026-04-09)
 
 Update dependencies to latest versions (2026-04-09)
 
+Update README with usage examples (2026-04-09)
+
