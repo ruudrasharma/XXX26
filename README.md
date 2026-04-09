@@ -6800,3 +6800,5 @@ Update README with usage examples (2026-04-09)
 
 Add type hints and improve readability (2026-04-09)
 
+Improve logging and monitoring (2026-04-09)
+
