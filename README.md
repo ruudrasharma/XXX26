@@ -6804,3 +6804,5 @@ Improve logging and monitoring (2026-04-09)
 
 Add type hints and improve readability (2026-04-09)
 
+Improve error handling in API client (2026-04-09)
+
