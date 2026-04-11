@@ -1314,3 +1314,5 @@ Add input validation for user forms (2026-04-11)
 
 Improve error handling in API client (2026-04-11)
 
+Resolve merge conflicts and clean history (2026-04-11)
+
