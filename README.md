@@ -6900,3 +6900,5 @@ Refactor legacy code to use modern patterns (2026-04-12)
 
 Add input validation for user forms (2026-04-12)
 
+Fix timezone handling issues (2026-04-12)
+
