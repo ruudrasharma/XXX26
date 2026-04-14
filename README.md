@@ -1338,3 +1338,5 @@ Fix minor UI alignment issues (2026-04-14)
 
 Refactor authentication module (2026-04-14)
 
+Write documentation for core modules (2026-04-14)
+
