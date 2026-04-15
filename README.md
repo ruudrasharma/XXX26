@@ -6938,3 +6938,5 @@ Fix timezone handling issues (2026-04-13)
 
 Add unit tests for utility functions (2026-04-15)
 
+Update README with usage examples (2026-04-15)
+
