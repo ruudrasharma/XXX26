@@ -1344,3 +1344,5 @@ Add unit tests for utility functions (2026-04-14)
 
 Code cleanup and style fixes (2026-04-15)
 
+Resolve merge conflicts and clean history (2026-04-15)
+
