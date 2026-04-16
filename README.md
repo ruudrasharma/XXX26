@@ -6942,3 +6942,5 @@ Update README with usage examples (2026-04-15)
 
 Add unit tests for utility functions (2026-04-16)
 
+Add export to CSV functionality (2026-04-16)
+
