@@ -1382,3 +1382,5 @@ Resolve merge conflicts and clean history (2026-04-17)
 
 Handle edge cases in file processing (2026-04-17)
 
+Update README with usage examples (2026-04-17)
+
