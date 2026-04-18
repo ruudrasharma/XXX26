@@ -6996,3 +6996,5 @@ Add export to CSV functionality (2026-04-18)
 
 Resolve merge conflicts and clean history (2026-04-18)
 
+Fix timezone handling issues (2026-04-18)
+
