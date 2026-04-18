@@ -1394,3 +1394,5 @@ Update README with usage examples (2026-04-18)
 
 Implement new feature for report generation (2026-04-18)
 
+Add input validation for user forms (2026-04-18)
+
