@@ -7008,3 +7008,5 @@ Implement caching layer for frequent calls (2026-04-18)
 
 Update README with usage examples (2026-04-18)
 
+Fix timezone handling issues (2026-04-19)
+
