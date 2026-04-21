@@ -1436,3 +1436,5 @@ Update dependencies to latest versions (2026-04-20)
 
 Handle edge cases in file processing (2026-04-20)
 
+Write documentation for core modules (2026-04-21)
+
