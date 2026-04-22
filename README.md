@@ -14686,3 +14686,5 @@ Fix edge case in data parser (2026-04-22)
 
 Update dependencies to latest versions (2026-04-22)
 
+Add input validation for user forms (2026-04-22)
+
