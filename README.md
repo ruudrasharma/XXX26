@@ -7064,3 +7064,5 @@ Fix bug in date formatting logic (2026-04-23)
 
 Add pagination support (2026-04-23)
 
+Improve search filtering logic (2026-04-23)
+
