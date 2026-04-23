@@ -7062,3 +7062,5 @@ Update README with usage examples (2026-04-21)
 
 Fix bug in date formatting logic (2026-04-23)
 
+Add pagination support (2026-04-23)
+
