@@ -7066,3 +7066,5 @@ Add pagination support (2026-04-23)
 
 Improve search filtering logic (2026-04-23)
 
+Update README with usage examples (2026-04-23)
+
