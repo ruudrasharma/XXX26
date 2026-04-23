@@ -7060,3 +7060,5 @@ Improve search filtering logic (2026-04-21)
 
 Update README with usage examples (2026-04-21)
 
+Fix bug in date formatting logic (2026-04-23)
+
