@@ -7116,3 +7116,5 @@ Add pagination support (2026-04-25)
 
 Fix timezone handling issues (2026-04-25)
 
+Fix minor UI alignment issues (2026-04-25)
+
