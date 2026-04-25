@@ -1472,3 +1472,5 @@ Update README with usage examples (2026-04-25)
 
 Refactor legacy code to use modern patterns (2026-04-25)
 
+Add unit tests for utility functions (2026-04-25)
+
