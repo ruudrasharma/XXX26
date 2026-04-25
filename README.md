@@ -7114,3 +7114,5 @@ Fix bug in date formatting logic (2026-04-25)
 
 Add pagination support (2026-04-25)
 
+Fix timezone handling issues (2026-04-25)
+
