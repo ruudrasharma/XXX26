@@ -7130,3 +7130,5 @@ Code cleanup and style fixes (2026-04-26)
 
 Handle edge cases in file processing (2026-04-26)
 
+Add export to CSV functionality (2026-04-26)
+
