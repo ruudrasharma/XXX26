@@ -7166,3 +7166,5 @@ Add unit tests for utility functions (2026-04-26)
 
 Update dependencies to latest versions (2026-04-26)
 
+Improve error handling in API client (2026-04-26)
+
