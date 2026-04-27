@@ -7194,3 +7194,5 @@ Fix timezone handling issues (2026-04-27)
 
 Improve logging and monitoring (2026-04-27)
 
+Improve error handling in API client (2026-04-27)
+
