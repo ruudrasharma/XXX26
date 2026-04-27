@@ -7190,3 +7190,5 @@ Add pagination support (2026-04-27)
 
 Resolve merge conflicts and clean history (2026-04-27)
 
+Fix timezone handling issues (2026-04-27)
+
