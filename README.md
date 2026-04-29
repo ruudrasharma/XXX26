@@ -7204,3 +7204,5 @@ Update README with usage examples (2026-04-29)
 
 Fix timezone handling issues (2026-04-29)
 
+Fix minor UI alignment issues (2026-04-29)
+
