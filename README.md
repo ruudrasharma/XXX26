@@ -1520,3 +1520,5 @@ Resolve merge conflicts and clean history (2026-04-30)
 
 Improve logging and monitoring (2026-04-30)
 
+Improve error handling in API client (2026-04-30)
+
