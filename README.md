@@ -7238,3 +7238,5 @@ Add pagination support (2026-04-30)
 
 Add type hints and improve readability (2026-04-30)
 
+Improve error handling in API client (2026-04-30)
+
