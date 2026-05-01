@@ -1538,3 +1538,5 @@ Update configuration and environment setup (2026-05-01)
 
 Add unit tests for utility functions (2026-05-01)
 
+Improve error handling in API client (2026-05-01)
+
