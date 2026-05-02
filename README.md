@@ -7276,3 +7276,5 @@ Fix bug in date formatting logic (2026-05-02)
 
 Resolve merge conflicts and clean history (2026-05-02)
 
+Update README with usage examples (2026-05-02)
+
