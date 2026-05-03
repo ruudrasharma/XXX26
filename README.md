@@ -7320,3 +7320,5 @@ Fix timezone handling issues (2026-05-03)
 
 Refactor authentication module (2026-05-03)
 
+Add export to CSV functionality (2026-05-03)
+
