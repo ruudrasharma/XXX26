@@ -7296,3 +7296,5 @@ Implement new feature for report generation (2026-05-03)
 
 Fix timezone handling issues (2026-05-03)
 
+Improve search filtering logic (2026-05-03)
+
