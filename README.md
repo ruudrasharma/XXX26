@@ -7328,3 +7328,5 @@ Handle edge cases in file processing (2026-05-03)
 
 Update dependencies to latest versions (2026-05-03)
 
+Update README with usage examples (2026-05-03)
+
