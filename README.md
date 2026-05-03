@@ -7316,3 +7316,5 @@ Improve logging and monitoring (2026-05-03)
 
 Fix edge case in data parser (2026-05-03)
 
+Fix timezone handling issues (2026-05-03)
+
