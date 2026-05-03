@@ -7338,3 +7338,5 @@ Implement new feature for report generation (2026-05-03)
 
 Add export to CSV functionality (2026-05-03)
 
+Fix minor UI alignment issues (2026-05-03)
+
