@@ -7360,3 +7360,5 @@ Update dependencies to latest versions (2026-05-04)
 
 Add export to CSV functionality (2026-05-04)
 
+Improve search filtering logic (2026-05-04)
+
