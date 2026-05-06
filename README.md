@@ -1614,3 +1614,5 @@ Update configuration and environment setup (2026-05-06)
 
 Add type hints and improve readability (2026-05-06)
 
+Improve error handling in API client (2026-05-06)
+
