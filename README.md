@@ -1618,3 +1618,5 @@ Improve error handling in API client (2026-05-06)
 
 Refactor legacy code to use modern patterns (2026-05-06)
 
+Resolve merge conflicts and clean history (2026-05-06)
+
