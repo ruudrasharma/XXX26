@@ -14920,3 +14920,5 @@ Add type hints and improve readability (2026-05-04)
 
 Update README with usage examples (2026-05-06)
 
+Fix bug in date formatting logic (2026-05-06)
+
