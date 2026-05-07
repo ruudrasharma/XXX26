@@ -7414,3 +7414,5 @@ Resolve merge conflicts and clean history (2026-05-07)
 
 Add export to CSV functionality (2026-05-07)
 
+Write documentation for core modules (2026-05-07)
+
