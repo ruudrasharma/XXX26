@@ -7412,3 +7412,5 @@ Improve logging and monitoring (2026-05-07)
 
 Resolve merge conflicts and clean history (2026-05-07)
 
+Add export to CSV functionality (2026-05-07)
+
