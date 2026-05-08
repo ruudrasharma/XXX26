@@ -7436,3 +7436,5 @@ Add export to CSV functionality (2026-05-08)
 
 Refactor authentication module (2026-05-08)
 
+Improve error handling in API client (2026-05-08)
+
