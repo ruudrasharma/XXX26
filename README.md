@@ -1634,3 +1634,5 @@ Improve logging and monitoring (2026-05-08)
 
 Refactor legacy code to use modern patterns (2026-05-08)
 
+Update README with usage examples (2026-05-08)
+
