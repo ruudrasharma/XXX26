@@ -14944,3 +14944,5 @@ Fix bug in date formatting logic (2026-05-07)
 
 Add unit tests for utility functions (2026-05-08)
 
+Update README with usage examples (2026-05-08)
+
