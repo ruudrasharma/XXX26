@@ -7536,3 +7536,5 @@ Write documentation for core modules (2026-05-10)
 
 Optimize database query performance (2026-05-10)
 
+Update README with usage examples (2026-05-10)
+
