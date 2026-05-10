@@ -1656,3 +1656,5 @@ Update README with usage examples (2026-05-09)
 
 Fix bug in date formatting logic (2026-05-10)
 
+Implement caching layer for frequent calls (2026-05-10)
+
