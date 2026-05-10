@@ -7488,3 +7488,5 @@ Fix timezone handling issues (2026-05-10)
 
 Add pagination support (2026-05-10)
 
+Improve logging and monitoring (2026-05-10)
+
