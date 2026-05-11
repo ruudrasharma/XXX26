@@ -1676,3 +1676,5 @@ Update dependencies to latest versions (2026-05-11)
 
 Write documentation for core modules (2026-05-11)
 
+Update README with usage examples (2026-05-11)
+
