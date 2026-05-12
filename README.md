@@ -7558,3 +7558,5 @@ Improve error handling in API client (2026-05-12)
 
 Improve search filtering logic (2026-05-12)
 
+Fix minor UI alignment issues (2026-05-12)
+
