@@ -7548,3 +7548,5 @@ Add unit tests for utility functions (2026-05-12)
 
 Update README with usage examples (2026-05-12)
 
+Improve search filtering logic (2026-05-12)
+
