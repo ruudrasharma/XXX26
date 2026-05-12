@@ -7582,3 +7582,5 @@ Optimize database query performance (2026-05-12)
 
 Improve search filtering logic (2026-05-12)
 
+Add export to CSV functionality (2026-05-12)
+
