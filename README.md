@@ -7590,3 +7590,5 @@ Fix bug in date formatting logic (2026-05-12)
 
 Optimize database query performance (2026-05-12)
 
+Update README with usage examples (2026-05-12)
+
