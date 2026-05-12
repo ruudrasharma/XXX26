@@ -7544,3 +7544,5 @@ Update README with usage examples (2026-05-10)
 
 Fix timezone handling issues (2026-05-12)
 
+Add unit tests for utility functions (2026-05-12)
+
