@@ -7570,3 +7570,5 @@ Resolve merge conflicts and clean history (2026-05-12)
 
 Add input validation for user forms (2026-05-12)
 
+Fix timezone handling issues (2026-05-12)
+
