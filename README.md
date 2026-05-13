@@ -7594,3 +7594,5 @@ Update README with usage examples (2026-05-12)
 
 Add input validation for user forms (2026-05-12)
 
+Fix minor UI alignment issues (2026-05-13)
+
