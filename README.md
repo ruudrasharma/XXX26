@@ -1700,3 +1700,5 @@ Update README with usage examples (2026-05-12)
 
 Code cleanup and style fixes (2026-05-13)
 
+Add unit tests for utility functions (2026-05-13)
+
