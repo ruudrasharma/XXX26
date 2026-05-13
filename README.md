@@ -1712,3 +1712,5 @@ Update README with usage examples (2026-05-13)
 
 Improve error handling in API client (2026-05-13)
 
+Update dependencies to latest versions (2026-05-13)
+
