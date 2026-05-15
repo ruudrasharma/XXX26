@@ -7628,3 +7628,5 @@ Add type hints and improve readability (2026-05-14)
 
 Fix timezone handling issues (2026-05-14)
 
+Fix minor UI alignment issues (2026-05-15)
+
