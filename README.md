@@ -7656,3 +7656,5 @@ Resolve merge conflicts and clean history (2026-05-16)
 
 Improve search filtering logic (2026-05-16)
 
+Update README with usage examples (2026-05-16)
+
