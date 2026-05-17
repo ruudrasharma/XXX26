@@ -7696,3 +7696,5 @@ Code cleanup and style fixes (2026-05-17)
 
 Code cleanup and style fixes (2026-05-17)
 
+Improve search filtering logic (2026-05-17)
+
