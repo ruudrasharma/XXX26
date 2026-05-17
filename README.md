@@ -7724,3 +7724,5 @@ Add export to CSV functionality (2026-05-17)
 
 Resolve merge conflicts and clean history (2026-05-17)
 
+Improve search filtering logic (2026-05-17)
+
