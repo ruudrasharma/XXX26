@@ -15116,3 +15116,5 @@ Handle edge cases in file processing (2026-05-17)
 
 Code cleanup and style fixes (2026-05-17)
 
+Improve error handling in API client (2026-05-17)
+
