@@ -1744,3 +1744,5 @@ Add input validation for user forms (2026-05-16)
 
 Resolve merge conflicts and clean history (2026-05-17)
 
+Update README with usage examples (2026-05-17)
+
