@@ -7774,3 +7774,5 @@ Resolve merge conflicts and clean history (2026-05-19)
 
 Add export to CSV functionality (2026-05-19)
 
+Code cleanup and style fixes (2026-05-19)
+
