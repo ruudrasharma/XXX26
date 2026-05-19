@@ -1776,3 +1776,5 @@ Add type hints and improve readability (2026-05-18)
 
 Fix edge case in data parser (2026-05-19)
 
+Fix bug in date formatting logic (2026-05-19)
+
