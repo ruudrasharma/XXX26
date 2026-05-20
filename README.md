@@ -7786,3 +7786,5 @@ Update dependencies to latest versions (2026-05-19)
 
 Resolve merge conflicts and clean history (2026-05-20)
 
+Fix timezone handling issues (2026-05-20)
+
