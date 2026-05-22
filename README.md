@@ -7838,3 +7838,5 @@ Code cleanup and style fixes (2026-05-22)
 
 Fix edge case in data parser (2026-05-22)
 
+Add pagination support (2026-05-22)
+
