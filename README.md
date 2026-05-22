@@ -15182,3 +15182,5 @@ Add unit tests for utility functions (2026-05-22)
 
 Code cleanup and style fixes (2026-05-22)
 
+Resolve merge conflicts and clean history (2026-05-22)
+
