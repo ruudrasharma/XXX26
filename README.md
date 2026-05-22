@@ -7828,3 +7828,5 @@ Fix minor UI alignment issues (2026-05-22)
 
 Update dependencies to latest versions (2026-05-22)
 
+Handle edge cases in file processing (2026-05-22)
+
