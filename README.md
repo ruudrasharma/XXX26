@@ -7882,3 +7882,5 @@ Implement caching layer for frequent calls (2026-05-23)
 
 Update configuration and environment setup (2026-05-23)
 
+Fix timezone handling issues (2026-05-23)
+
