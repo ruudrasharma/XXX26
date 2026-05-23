@@ -15220,3 +15220,5 @@ Add type hints and improve readability (2026-05-23)
 
 Update configuration and environment setup (2026-05-23)
 
+Update README with usage examples (2026-05-23)
+
