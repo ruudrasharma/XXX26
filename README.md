@@ -15202,3 +15202,5 @@ Fix bug in date formatting logic (2026-05-23)
 
 Code cleanup and style fixes (2026-05-23)
 
+Improve error handling in API client (2026-05-23)
+
