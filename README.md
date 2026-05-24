@@ -7890,3 +7890,5 @@ Add unit tests for utility functions (2026-05-23)
 
 Fix minor UI alignment issues (2026-05-24)
 
+Add export to CSV functionality (2026-05-24)
+
