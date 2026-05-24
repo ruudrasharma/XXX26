@@ -7892,3 +7892,5 @@ Fix minor UI alignment issues (2026-05-24)
 
 Add export to CSV functionality (2026-05-24)
 
+Add input validation for user forms (2026-05-24)
+
