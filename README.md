@@ -7940,3 +7940,5 @@ Improve search filtering logic (2026-05-26)
 
 Optimize database query performance (2026-05-26)
 
+Update README with usage examples (2026-05-26)
+
