@@ -7936,3 +7936,5 @@ Add export to CSV functionality (2026-05-26)
 
 Fix minor UI alignment issues (2026-05-26)
 
+Improve search filtering logic (2026-05-26)
+
