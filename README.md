@@ -7934,3 +7934,5 @@ Add type hints and improve readability (2026-05-26)
 
 Add export to CSV functionality (2026-05-26)
 
+Fix minor UI alignment issues (2026-05-26)
+
