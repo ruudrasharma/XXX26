@@ -1890,3 +1890,5 @@ Code cleanup and style fixes (2026-05-26)
 
 Update dependencies to latest versions (2026-05-28)
 
+Refactor authentication module (2026-05-28)
+
