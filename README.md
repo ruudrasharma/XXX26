@@ -15294,3 +15294,5 @@ Improve error handling in API client (2026-05-28)
 
 Fix bug in date formatting logic (2026-05-29)
 
+Fix minor UI alignment issues (2026-05-29)
+
