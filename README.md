@@ -7988,3 +7988,5 @@ Add input validation for user forms (2026-05-28)
 
 Add input validation for user forms (2026-05-29)
 
+Improve error handling in API client (2026-05-29)
+
