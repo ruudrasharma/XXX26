@@ -1916,3 +1916,5 @@ Update configuration and environment setup (2026-05-30)
 
 Update dependencies to latest versions (2026-05-30)
 
+Write documentation for core modules (2026-05-30)
+
