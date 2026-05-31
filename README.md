@@ -8024,3 +8024,5 @@ Code cleanup and style fixes (2026-05-31)
 
 Improve logging and monitoring (2026-05-31)
 
+Add export to CSV functionality (2026-05-31)
+
