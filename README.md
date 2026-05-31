@@ -8012,3 +8012,5 @@ Fix bug in date formatting logic (2026-05-31)
 
 Improve logging and monitoring (2026-05-31)
 
+Write documentation for core modules (2026-05-31)
+
