@@ -1942,3 +1942,5 @@ Implement new feature for report generation (2026-06-01)
 
 Update README with usage examples (2026-06-01)
 
+Fix bug in date formatting logic (2026-06-01)
+
