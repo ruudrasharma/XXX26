@@ -8046,3 +8046,5 @@ Refactor legacy code to use modern patterns (2026-06-01)
 
 Add pagination support (2026-06-01)
 
+Improve error handling in API client (2026-06-01)
+
