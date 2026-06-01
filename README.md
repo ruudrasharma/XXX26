@@ -1948,3 +1948,5 @@ Resolve merge conflicts and clean history (2026-06-01)
 
 Add input validation for user forms (2026-06-01)
 
+Fix minor UI alignment issues (2026-06-01)
+
