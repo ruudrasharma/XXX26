@@ -8028,3 +8028,5 @@ Add export to CSV functionality (2026-05-31)
 
 Update CI pipeline configuration (2026-05-31)
 
+Refactor legacy code to use modern patterns (2026-06-01)
+
