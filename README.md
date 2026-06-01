@@ -8034,3 +8034,5 @@ Improve error handling in API client (2026-06-01)
 
 Improve logging and monitoring (2026-06-01)
 
+Improve search filtering logic (2026-06-01)
+
