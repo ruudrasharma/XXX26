@@ -1960,3 +1960,5 @@ Fix minor UI alignment issues (2026-06-01)
 
 Update dependencies to latest versions (2026-06-02)
 
+Refactor authentication module (2026-06-02)
+
