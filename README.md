@@ -8050,3 +8050,5 @@ Improve error handling in API client (2026-06-01)
 
 Fix timezone handling issues (2026-06-01)
 
+Resolve merge conflicts and clean history (2026-06-02)
+
