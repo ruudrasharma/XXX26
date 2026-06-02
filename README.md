@@ -15380,3 +15380,5 @@ Update README with usage examples (2026-06-02)
 
 Add type hints and improve readability (2026-06-02)
 
+Write documentation for core modules (2026-06-02)
+
