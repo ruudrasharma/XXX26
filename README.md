@@ -1958,3 +1958,5 @@ Code cleanup and style fixes (2026-06-01)
 
 Fix minor UI alignment issues (2026-06-01)
 
+Update dependencies to latest versions (2026-06-02)
+
