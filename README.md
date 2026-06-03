@@ -8092,3 +8092,5 @@ Update dependencies to latest versions (2026-06-03)
 
 Add type hints and improve readability (2026-06-03)
 
+Improve error handling in API client (2026-06-03)
+
