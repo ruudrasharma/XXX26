@@ -8068,3 +8068,5 @@ Optimize database query performance (2026-06-03)
 
 Update CI pipeline configuration (2026-06-03)
 
+Update README with usage examples (2026-06-03)
+
