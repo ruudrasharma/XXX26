@@ -15424,3 +15424,5 @@ Resolve merge conflicts and clean history (2026-06-04)
 
 Implement caching layer for frequent calls (2026-06-04)
 
+Write documentation for core modules (2026-06-04)
+
