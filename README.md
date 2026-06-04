@@ -1982,3 +1982,5 @@ Handle edge cases in file processing (2026-06-04)
 
 Optimize database query performance (2026-06-04)
 
+Update README with usage examples (2026-06-04)
+
