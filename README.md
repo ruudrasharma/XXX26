@@ -1998,3 +1998,5 @@ Update dependencies to latest versions (2026-06-05)
 
 Add input validation for user forms (2026-06-05)
 
+Fix bug in date formatting logic (2026-06-05)
+
