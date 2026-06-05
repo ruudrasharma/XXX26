@@ -1994,3 +1994,5 @@ Update README with usage examples (2026-06-05)
 
 Implement new feature for report generation (2026-06-05)
 
+Update dependencies to latest versions (2026-06-05)
+
