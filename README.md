@@ -8124,3 +8124,5 @@ Refactor legacy code to use modern patterns (2026-06-05)
 
 Refactor legacy code to use modern patterns (2026-06-05)
 
+Resolve merge conflicts and clean history (2026-06-05)
+
