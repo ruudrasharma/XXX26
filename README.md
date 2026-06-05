@@ -1990,3 +1990,5 @@ Implement new feature for report generation (2026-06-05)
 
 Implement caching layer for frequent calls (2026-06-05)
 
+Update README with usage examples (2026-06-05)
+
