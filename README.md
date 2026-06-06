@@ -8136,3 +8136,5 @@ Refactor authentication module (2026-06-05)
 
 Write documentation for core modules (2026-06-06)
 
+Fix timezone handling issues (2026-06-06)
+
