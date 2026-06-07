@@ -8190,3 +8190,5 @@ Improve search filtering logic (2026-06-07)
 
 Implement caching layer for frequent calls (2026-06-07)
 
+Add export to CSV functionality (2026-06-07)
+
