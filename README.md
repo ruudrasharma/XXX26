@@ -2050,3 +2050,5 @@ Code cleanup and style fixes (2026-06-08)
 
 Resolve merge conflicts and clean history (2026-06-08)
 
+Write documentation for core modules (2026-06-08)
+
