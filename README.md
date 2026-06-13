@@ -8292,3 +8292,5 @@ Code cleanup and style fixes (2026-06-13)
 
 Update configuration and environment setup (2026-06-13)
 
+Add export to CSV functionality (2026-06-13)
+
