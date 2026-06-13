@@ -2100,3 +2100,5 @@ Implement new feature for report generation (2026-06-12)
 
 Handle edge cases in file processing (2026-06-13)
 
+Update README with usage examples (2026-06-13)
+
