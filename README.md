@@ -8276,3 +8276,5 @@ Optimize database query performance (2026-06-12)
 
 Update CI pipeline configuration (2026-06-13)
 
+Add export to CSV functionality (2026-06-13)
+
