@@ -8302,3 +8302,5 @@ Improve search filtering logic (2026-06-13)
 
 Add export to CSV functionality (2026-06-13)
 
+Write documentation for core modules (2026-06-13)
+
