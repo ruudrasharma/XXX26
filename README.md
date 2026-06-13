@@ -8306,3 +8306,5 @@ Write documentation for core modules (2026-06-13)
 
 Refactor legacy code to use modern patterns (2026-06-13)
 
+Fix timezone handling issues (2026-06-13)
+
