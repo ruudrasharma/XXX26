@@ -8300,3 +8300,5 @@ Resolve merge conflicts and clean history (2026-06-13)
 
 Improve search filtering logic (2026-06-13)
 
+Add export to CSV functionality (2026-06-13)
+
