@@ -8372,3 +8372,5 @@ Fix minor UI alignment issues (2026-06-14)
 
 Fix timezone handling issues (2026-06-14)
 
+Optimize database query performance (2026-06-14)
+
