@@ -2130,3 +2130,5 @@ Improve logging and monitoring (2026-06-14)
 
 Update dependencies to latest versions (2026-06-14)
 
+Write documentation for core modules (2026-06-15)
+
