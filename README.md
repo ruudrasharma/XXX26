@@ -8390,3 +8390,5 @@ Code cleanup and style fixes (2026-06-16)
 
 Update README with usage examples (2026-06-16)
 
+Resolve merge conflicts and clean history (2026-06-16)
+
