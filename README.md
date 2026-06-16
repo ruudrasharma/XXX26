@@ -8384,3 +8384,5 @@ Fix timezone handling issues (2026-06-15)
 
 Add pagination support (2026-06-16)
 
+Resolve merge conflicts and clean history (2026-06-16)
+
