@@ -2150,3 +2150,5 @@ Refactor legacy code to use modern patterns (2026-06-17)
 
 Code cleanup and style fixes (2026-06-17)
 
+Update README with usage examples (2026-06-17)
+
