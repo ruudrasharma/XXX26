@@ -15632,3 +15632,5 @@ Code cleanup and style fixes (2026-06-18)
 
 Improve error handling in API client (2026-06-18)
 
+Update README with usage examples (2026-06-18)
+
