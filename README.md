@@ -15622,3 +15622,5 @@ Update configuration and environment setup (2026-06-18)
 
 Refactor legacy code to use modern patterns (2026-06-18)
 
+Resolve merge conflicts and clean history (2026-06-18)
+
