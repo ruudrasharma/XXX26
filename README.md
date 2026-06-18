@@ -8414,3 +8414,5 @@ Refactor legacy code to use modern patterns (2026-06-18)
 
 Refactor legacy code to use modern patterns (2026-06-18)
 
+Improve error handling in API client (2026-06-18)
+
