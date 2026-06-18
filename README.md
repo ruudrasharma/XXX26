@@ -15626,3 +15626,5 @@ Resolve merge conflicts and clean history (2026-06-18)
 
 Update dependencies to latest versions (2026-06-18)
 
+Write documentation for core modules (2026-06-18)
+
