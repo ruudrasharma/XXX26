@@ -15630,3 +15630,5 @@ Write documentation for core modules (2026-06-18)
 
 Code cleanup and style fixes (2026-06-18)
 
+Improve error handling in API client (2026-06-18)
+
