@@ -2166,3 +2166,5 @@ Fix minor UI alignment issues (2026-06-19)
 
 Improve error handling in API client (2026-06-19)
 
+Add type hints and improve readability (2026-06-19)
+
