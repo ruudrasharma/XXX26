@@ -8480,3 +8480,5 @@ Add type hints and improve readability (2026-06-20)
 
 Improve search filtering logic (2026-06-20)
 
+Fix edge case in data parser (2026-06-20)
+
