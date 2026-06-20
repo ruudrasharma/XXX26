@@ -15654,3 +15654,5 @@ Fix bug in date formatting logic (2026-06-20)
 
 Improve error handling in API client (2026-06-20)
 
+Write documentation for core modules (2026-06-20)
+
