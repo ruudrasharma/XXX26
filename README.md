@@ -8472,3 +8472,5 @@ Update dependencies to latest versions (2026-06-20)
 
 Add input validation for user forms (2026-06-20)
 
+Fix timezone handling issues (2026-06-20)
+
