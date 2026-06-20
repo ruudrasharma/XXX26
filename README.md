@@ -2190,3 +2190,5 @@ Improve logging and monitoring (2026-06-20)
 
 Implement new feature for report generation (2026-06-20)
 
+Update README with usage examples (2026-06-20)
+
