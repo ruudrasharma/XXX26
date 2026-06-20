@@ -8466,3 +8466,5 @@ Add type hints and improve readability (2026-06-20)
 
 Write documentation for core modules (2026-06-20)
 
+Improve search filtering logic (2026-06-20)
+
