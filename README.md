@@ -8514,3 +8514,5 @@ Implement new feature for report generation (2026-06-21)
 
 Add pagination support (2026-06-21)
 
+Fix timezone handling issues (2026-06-21)
+
