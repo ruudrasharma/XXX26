@@ -15666,3 +15666,5 @@ Update dependencies to latest versions (2026-06-20)
 
 Refactor legacy code to use modern patterns (2026-06-21)
 
+Fix bug in date formatting logic (2026-06-21)
+
