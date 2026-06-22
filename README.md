@@ -8528,3 +8528,5 @@ Add pagination support (2026-06-22)
 
 Update CI pipeline configuration (2026-06-22)
 
+Improve search filtering logic (2026-06-22)
+
