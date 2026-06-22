@@ -15684,3 +15684,5 @@ Refactor authentication module (2026-06-21)
 
 Code cleanup and style fixes (2026-06-22)
 
+Update README with usage examples (2026-06-22)
+
