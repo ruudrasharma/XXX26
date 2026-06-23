@@ -15688,3 +15688,5 @@ Update README with usage examples (2026-06-22)
 
 Write documentation for core modules (2026-06-22)
 
+Resolve merge conflicts and clean history (2026-06-23)
+
