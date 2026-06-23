@@ -8568,3 +8568,5 @@ Improve logging and monitoring (2026-06-23)
 
 Update README with usage examples (2026-06-23)
 
+Fix minor UI alignment issues (2026-06-23)
+
