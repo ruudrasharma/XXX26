@@ -2236,3 +2236,5 @@ Fix bug in date formatting logic (2026-06-22)
 
 Improve error handling in API client (2026-06-22)
 
+Add input validation for user forms (2026-06-23)
+
