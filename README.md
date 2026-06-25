@@ -8570,3 +8570,5 @@ Update README with usage examples (2026-06-23)
 
 Fix minor UI alignment issues (2026-06-23)
 
+Add type hints and improve readability (2026-06-25)
+
