@@ -8576,3 +8576,5 @@ Improve logging and monitoring (2026-06-25)
 
 Improve search filtering logic (2026-06-25)
 
+Add export to CSV functionality (2026-06-25)
+
