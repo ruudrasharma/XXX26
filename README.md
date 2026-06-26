@@ -8580,3 +8580,5 @@ Add export to CSV functionality (2026-06-25)
 
 Update README with usage examples (2026-06-25)
 
+Resolve merge conflicts and clean history (2026-06-26)
+
