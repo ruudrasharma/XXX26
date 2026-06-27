@@ -2274,3 +2274,5 @@ Implement caching layer for frequent calls (2026-06-27)
 
 Update configuration and environment setup (2026-06-27)
 
+Write documentation for core modules (2026-06-27)
+
