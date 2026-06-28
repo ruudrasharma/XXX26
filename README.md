@@ -8666,3 +8666,5 @@ Add type hints and improve readability (2026-06-28)
 
 Handle edge cases in file processing (2026-06-28)
 
+Fix minor UI alignment issues (2026-06-28)
+
