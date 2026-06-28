@@ -8622,3 +8622,5 @@ Improve search filtering logic (2026-06-28)
 
 Update dependencies to latest versions (2026-06-28)
 
+Fix timezone handling issues (2026-06-28)
+
