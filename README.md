@@ -2286,3 +2286,5 @@ Write documentation for core modules (2026-06-28)
 
 Fix minor UI alignment issues (2026-06-28)
 
+Improve error handling in API client (2026-06-28)
+
