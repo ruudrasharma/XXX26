@@ -2292,3 +2292,5 @@ Improve logging and monitoring (2026-06-28)
 
 Improve error handling in API client (2026-06-28)
 
+Update README with usage examples (2026-06-28)
+
