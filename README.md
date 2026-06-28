@@ -8676,3 +8676,5 @@ Add pagination support (2026-06-28)
 
 Refactor legacy code to use modern patterns (2026-06-28)
 
+Fix minor UI alignment issues (2026-06-28)
+
