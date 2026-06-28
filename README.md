@@ -8658,3 +8658,5 @@ Fix edge case in data parser (2026-06-28)
 
 Update dependencies to latest versions (2026-06-28)
 
+Add export to CSV functionality (2026-06-28)
+
