@@ -16300,3 +16300,5 @@ Improve error handling in API client (2026-02-19)
 
 Handle edge cases in file processing (2026-07-01)
 
+Update README with usage examples (2026-07-01)
+
