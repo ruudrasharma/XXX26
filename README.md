@@ -8700,3 +8700,5 @@ Improve search filtering logic (2026-06-30)
 
 Fix minor UI alignment issues (2026-07-01)
 
+Update dependencies to latest versions (2026-07-01)
+
