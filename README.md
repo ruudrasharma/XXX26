@@ -8712,3 +8712,5 @@ Update CI pipeline configuration (2026-07-01)
 
 Fix timezone handling issues (2026-07-01)
 
+Improve search filtering logic (2026-07-01)
+
