@@ -8738,3 +8738,5 @@ Improve search filtering logic (2026-07-02)
 
 Improve search filtering logic (2026-07-04)
 
+Add export to CSV functionality (2026-07-04)
+
