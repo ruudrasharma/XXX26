@@ -8742,3 +8742,5 @@ Add export to CSV functionality (2026-07-04)
 
 Improve error handling in API client (2026-07-04)
 
+Update configuration and environment setup (2026-07-04)
+
