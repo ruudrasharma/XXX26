@@ -8792,3 +8792,5 @@ Code cleanup and style fixes (2026-07-05)
 
 Refactor legacy code to use modern patterns (2026-07-05)
 
+Update README with usage examples (2026-07-05)
+
