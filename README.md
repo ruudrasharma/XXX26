@@ -8796,3 +8796,5 @@ Update README with usage examples (2026-07-05)
 
 Improve logging and monitoring (2026-07-05)
 
+Add pagination support (2026-07-05)
+
