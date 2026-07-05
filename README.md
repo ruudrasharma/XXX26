@@ -8790,3 +8790,5 @@ Add export to CSV functionality (2026-07-05)
 
 Code cleanup and style fixes (2026-07-05)
 
+Refactor legacy code to use modern patterns (2026-07-05)
+
