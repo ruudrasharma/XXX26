@@ -8814,3 +8814,5 @@ Fix timezone handling issues (2026-07-06)
 
 Implement new feature for report generation (2026-07-06)
 
+Update README with usage examples (2026-07-06)
+
