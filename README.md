@@ -8830,3 +8830,5 @@ Improve search filtering logic (2026-07-06)
 
 Optimize database query performance (2026-07-06)
 
+Fix bug in date formatting logic (2026-07-06)
+
