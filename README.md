@@ -8820,3 +8820,5 @@ Improve logging and monitoring (2026-07-06)
 
 Improve search filtering logic (2026-07-06)
 
+Improve error handling in API client (2026-07-06)
+
