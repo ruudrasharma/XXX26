@@ -8848,3 +8848,5 @@ Fix timezone handling issues (2026-07-07)
 
 Resolve merge conflicts and clean history (2026-07-07)
 
+Add export to CSV functionality (2026-07-07)
+
