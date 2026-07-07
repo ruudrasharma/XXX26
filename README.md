@@ -8866,3 +8866,5 @@ Fix timezone handling issues (2026-07-07)
 
 Add pagination support (2026-07-07)
 
+Update README with usage examples (2026-07-07)
+
