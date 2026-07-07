@@ -8870,3 +8870,5 @@ Update README with usage examples (2026-07-07)
 
 Fix edge case in data parser (2026-07-07)
 
+Resolve merge conflicts and clean history (2026-07-07)
+
