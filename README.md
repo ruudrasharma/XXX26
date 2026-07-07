@@ -8862,3 +8862,5 @@ Update README with usage examples (2026-07-07)
 
 Fix minor UI alignment issues (2026-07-07)
 
+Fix timezone handling issues (2026-07-07)
+
