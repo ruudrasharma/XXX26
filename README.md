@@ -8844,3 +8844,5 @@ Implement caching layer for frequent calls (2026-07-06)
 
 Update configuration and environment setup (2026-07-07)
 
+Fix timezone handling issues (2026-07-07)
+
