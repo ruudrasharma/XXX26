@@ -8864,3 +8864,5 @@ Fix minor UI alignment issues (2026-07-07)
 
 Fix timezone handling issues (2026-07-07)
 
+Add pagination support (2026-07-07)
+
