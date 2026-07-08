@@ -16356,3 +16356,5 @@ Improve error handling in API client (2026-07-06)
 
 Improve error handling in API client (2026-07-08)
 
+Fix bug in date formatting logic (2026-07-08)
+
