@@ -8874,3 +8874,5 @@ Resolve merge conflicts and clean history (2026-07-07)
 
 Handle edge cases in file processing (2026-07-07)
 
+Add export to CSV functionality (2026-07-08)
+
