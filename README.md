@@ -2408,3 +2408,5 @@ Refactor legacy code to use modern patterns (2026-07-09)
 
 Refactor legacy code to use modern patterns (2026-07-09)
 
+Write documentation for core modules (2026-07-10)
+
