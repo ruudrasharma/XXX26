@@ -8894,3 +8894,5 @@ Implement new feature for report generation (2026-07-10)
 
 Refactor legacy code to use modern patterns (2026-07-10)
 
+Write documentation for core modules (2026-07-10)
+
