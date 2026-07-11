@@ -8926,3 +8926,5 @@ Refactor legacy code to use modern patterns (2026-07-11)
 
 Improve logging and monitoring (2026-07-11)
 
+Add export to CSV functionality (2026-07-11)
+
