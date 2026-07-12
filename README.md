@@ -16396,3 +16396,5 @@ Improve error handling in API client (2026-07-11)
 
 Fix edge case in data parser (2026-07-12)
 
+Fix minor UI alignment issues (2026-07-12)
+
