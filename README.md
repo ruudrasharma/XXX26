@@ -16400,3 +16400,5 @@ Fix minor UI alignment issues (2026-07-12)
 
 Improve logging and monitoring (2026-07-12)
 
+Update README with usage examples (2026-07-12)
+
