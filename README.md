@@ -8968,3 +8968,5 @@ Update CI pipeline configuration (2026-07-12)
 
 Fix edge case in data parser (2026-07-12)
 
+Improve search filtering logic (2026-07-12)
+
