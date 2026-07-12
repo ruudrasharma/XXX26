@@ -8976,3 +8976,5 @@ Resolve merge conflicts and clean history (2026-07-12)
 
 Improve error handling in API client (2026-07-12)
 
+Add export to CSV functionality (2026-07-12)
+
