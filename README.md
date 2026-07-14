@@ -2468,3 +2468,5 @@ Update dependencies to latest versions (2026-07-14)
 
 Refactor legacy code to use modern patterns (2026-07-14)
 
+Resolve merge conflicts and clean history (2026-07-14)
+
