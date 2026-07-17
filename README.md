@@ -16438,3 +16438,5 @@ Fix bug in date formatting logic (2026-07-17)
 
 Write documentation for core modules (2026-07-17)
 
+Update README with usage examples (2026-07-17)
+
