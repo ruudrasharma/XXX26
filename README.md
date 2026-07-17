@@ -9030,3 +9030,5 @@ Add type hints and improve readability (2026-07-17)
 
 Update dependencies to latest versions (2026-07-17)
 
+Update README with usage examples (2026-07-17)
+
