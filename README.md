@@ -2508,3 +2508,5 @@ Code cleanup and style fixes (2026-07-18)
 
 Improve logging and monitoring (2026-07-18)
 
+Refactor legacy code to use modern patterns (2026-07-18)
+
