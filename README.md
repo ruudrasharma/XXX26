@@ -2540,3 +2540,5 @@ Handle edge cases in file processing (2026-07-19)
 
 Handle edge cases in file processing (2026-07-19)
 
+Update README with usage examples (2026-07-19)
+
