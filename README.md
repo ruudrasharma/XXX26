@@ -16464,3 +16464,5 @@ Improve logging and monitoring (2026-07-19)
 
 Fix minor UI alignment issues (2026-07-19)
 
+Improve error handling in API client (2026-07-19)
+
