@@ -9088,3 +9088,5 @@ Improve error handling in API client (2026-07-19)
 
 Add export to CSV functionality (2026-07-19)
 
+Add pagination support (2026-07-19)
+
