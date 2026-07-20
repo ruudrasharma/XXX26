@@ -2558,3 +2558,5 @@ Update README with usage examples (2026-07-20)
 
 Resolve merge conflicts and clean history (2026-07-20)
 
+Refactor legacy code to use modern patterns (2026-07-20)
+
