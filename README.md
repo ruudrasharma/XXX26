@@ -9126,3 +9126,5 @@ Update configuration and environment setup (2026-07-21)
 
 Refactor legacy code to use modern patterns (2026-07-21)
 
+Update README with usage examples (2026-07-21)
+
