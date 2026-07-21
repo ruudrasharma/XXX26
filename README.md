@@ -9128,3 +9128,5 @@ Refactor legacy code to use modern patterns (2026-07-21)
 
 Update README with usage examples (2026-07-21)
 
+Update dependencies to latest versions (2026-07-21)
+
