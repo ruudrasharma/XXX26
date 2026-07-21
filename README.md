@@ -16488,3 +16488,5 @@ Update README with usage examples (2026-07-21)
 
 Update README with usage examples (2026-07-21)
 
+Fix bug in date formatting logic (2026-07-21)
+
