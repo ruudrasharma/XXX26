@@ -9134,3 +9134,5 @@ Implement caching layer for frequent calls (2026-07-21)
 
 Update configuration and environment setup (2026-07-21)
 
+Update README with usage examples (2026-07-21)
+
