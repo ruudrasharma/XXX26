@@ -16484,3 +16484,5 @@ Fix bug in date formatting logic (2026-07-20)
 
 Refactor legacy code to use modern patterns (2026-07-20)
 
+Update README with usage examples (2026-07-21)
+
