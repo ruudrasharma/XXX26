@@ -2610,3 +2610,5 @@ Update dependencies to latest versions (2026-07-25)
 
 Implement new feature for report generation (2026-07-25)
 
+Improve error handling in API client (2026-07-25)
+
