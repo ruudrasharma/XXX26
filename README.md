@@ -2624,3 +2624,5 @@ Improve logging and monitoring (2026-07-26)
 
 Update dependencies to latest versions (2026-07-26)
 
+Fix edge case in data parser (2026-07-26)
+
