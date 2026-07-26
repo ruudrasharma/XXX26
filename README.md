@@ -9218,3 +9218,5 @@ Resolve merge conflicts and clean history (2026-07-26)
 
 Implement caching layer for frequent calls (2026-07-26)
 
+Update README with usage examples (2026-07-26)
+
