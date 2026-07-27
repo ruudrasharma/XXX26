@@ -16548,3 +16548,5 @@ Fix bug in date formatting logic (2026-07-27)
 
 Update README with usage examples (2026-07-27)
 
+Fix minor UI alignment issues (2026-07-27)
+
