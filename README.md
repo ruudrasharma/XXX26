@@ -16542,3 +16542,5 @@ Update dependencies to latest versions (2026-07-26)
 
 Update README with usage examples (2026-07-26)
 
+Code cleanup and style fixes (2026-07-27)
+
