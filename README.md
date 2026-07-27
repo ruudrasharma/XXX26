@@ -2642,3 +2642,5 @@ Fix bug in date formatting logic (2026-07-27)
 
 Fix minor UI alignment issues (2026-07-27)
 
+Improve error handling in API client (2026-07-27)
+
