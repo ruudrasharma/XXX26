@@ -9234,3 +9234,5 @@ Update README with usage examples (2026-07-28)
 
 Add pagination support (2026-07-28)
 
+Add unit tests for utility functions (2026-07-28)
+
