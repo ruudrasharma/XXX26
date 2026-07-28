@@ -9230,3 +9230,5 @@ Fix timezone handling issues (2026-07-28)
 
 Add export to CSV functionality (2026-07-28)
 
+Update README with usage examples (2026-07-28)
+
