@@ -2660,3 +2660,5 @@ Fix bug in date formatting logic (2026-07-28)
 
 Refactor legacy code to use modern patterns (2026-07-28)
 
+Improve error handling in API client (2026-07-28)
+
