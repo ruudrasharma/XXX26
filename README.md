@@ -9228,3 +9228,5 @@ Refactor authentication module (2026-07-28)
 
 Fix timezone handling issues (2026-07-28)
 
+Add export to CSV functionality (2026-07-28)
+
