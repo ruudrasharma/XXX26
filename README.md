@@ -9250,3 +9250,5 @@ Add pagination support (2026-07-29)
 
 Update configuration and environment setup (2026-07-29)
 
+Fix bug in date formatting logic (2026-07-29)
+
