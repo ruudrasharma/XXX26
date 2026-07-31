@@ -9272,3 +9272,5 @@ Update README with usage examples (2026-07-31)
 
 Add type hints and improve readability (2026-07-31)
 
+Update configuration and environment setup (2026-07-31)
+
