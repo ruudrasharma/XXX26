@@ -9266,3 +9266,5 @@ Add pagination support (2026-07-31)
 
 Improve search filtering logic (2026-07-31)
 
+Add export to CSV functionality (2026-07-31)
+
