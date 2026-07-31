@@ -9294,3 +9294,5 @@ Write documentation for core modules (2026-07-31)
 
 Update README with usage examples (2026-07-31)
 
+Add export to CSV functionality (2026-07-31)
+
