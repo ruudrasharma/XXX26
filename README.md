@@ -16598,3 +16598,5 @@ Update README with usage examples (2026-08-01)
 
 Resolve merge conflicts and clean history (2026-08-01)
 
+Update dependencies to latest versions (2026-08-01)
+
