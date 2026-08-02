@@ -9338,3 +9338,5 @@ Update README with usage examples (2026-08-02)
 
 Fix minor UI alignment issues (2026-08-02)
 
+Update CI pipeline configuration (2026-08-02)
+
