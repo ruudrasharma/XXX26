@@ -16620,3 +16620,5 @@ Code cleanup and style fixes (2026-08-03)
 
 Update README with usage examples (2026-08-03)
 
+Refactor legacy code to use modern patterns (2026-08-03)
+
