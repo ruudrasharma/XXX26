@@ -2720,3 +2720,5 @@ Add type hints and improve readability (2026-08-03)
 
 Update README with usage examples (2026-08-03)
 
+Fix minor UI alignment issues (2026-08-03)
+
