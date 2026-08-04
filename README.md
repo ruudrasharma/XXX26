@@ -9416,3 +9416,5 @@ Fix minor UI alignment issues (2026-08-04)
 
 Improve logging and monitoring (2026-08-04)
 
+Improve error handling in API client (2026-08-04)
+
