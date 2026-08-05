@@ -16622,3 +16622,5 @@ Update README with usage examples (2026-08-03)
 
 Refactor legacy code to use modern patterns (2026-08-03)
 
+Improve error handling in API client (2026-08-05)
+
