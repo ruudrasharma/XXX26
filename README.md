@@ -16628,3 +16628,5 @@ Update README with usage examples (2026-08-05)
 
 Improve error handling in API client (2026-08-05)
 
+Code cleanup and style fixes (2026-08-06)
+
