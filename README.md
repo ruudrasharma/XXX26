@@ -9432,3 +9432,5 @@ Fix minor UI alignment issues (2026-08-05)
 
 Write documentation for core modules (2026-08-05)
 
+Fix timezone handling issues (2026-08-06)
+
