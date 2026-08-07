@@ -9488,3 +9488,5 @@ Update configuration and environment setup (2026-08-07)
 
 Add input validation for user forms (2026-08-07)
 
+Fix timezone handling issues (2026-08-07)
+
