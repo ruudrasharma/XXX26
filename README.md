@@ -9492,3 +9492,5 @@ Fix timezone handling issues (2026-08-07)
 
 Improve logging and monitoring (2026-08-07)
 
+Add pagination support (2026-08-07)
+
