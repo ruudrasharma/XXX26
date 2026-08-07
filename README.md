@@ -9480,3 +9480,5 @@ Code cleanup and style fixes (2026-08-07)
 
 Fix timezone handling issues (2026-08-07)
 
+Add export to CSV functionality (2026-08-07)
+
