@@ -16656,3 +16656,5 @@ Update configuration and environment setup (2026-08-08)
 
 Update configuration and environment setup (2026-08-08)
 
+Improve error handling in API client (2026-08-08)
+
