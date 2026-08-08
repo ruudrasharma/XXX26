@@ -9512,3 +9512,5 @@ Add export to CSV functionality (2026-08-08)
 
 Write documentation for core modules (2026-08-08)
 
+Resolve merge conflicts and clean history (2026-08-08)
+
