@@ -16646,3 +16646,5 @@ Improve error handling in API client (2026-08-07)
 
 Update README with usage examples (2026-08-08)
 
+Resolve merge conflicts and clean history (2026-08-08)
+
