@@ -9532,3 +9532,5 @@ Update README with usage examples (2026-08-08)
 
 Update README with usage examples (2026-08-08)
 
+Add pagination support (2026-08-08)
+
