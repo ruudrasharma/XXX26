@@ -16666,3 +16666,5 @@ Code cleanup and style fixes (2026-08-09)
 
 Update configuration and environment setup (2026-08-09)
 
+Update README with usage examples (2026-08-09)
+
