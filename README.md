@@ -9568,3 +9568,5 @@ Add input validation for user forms (2026-08-09)
 
 Improve error handling in API client (2026-08-09)
 
+Update README with usage examples (2026-08-09)
+
