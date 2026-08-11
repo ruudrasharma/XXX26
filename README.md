@@ -9600,3 +9600,5 @@ Fix timezone handling issues (2026-08-11)
 
 Write documentation for core modules (2026-08-11)
 
+Improve error handling in API client (2026-08-11)
+
