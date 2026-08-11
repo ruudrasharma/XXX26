@@ -9598,3 +9598,5 @@ Update CI pipeline configuration (2026-08-11)
 
 Fix timezone handling issues (2026-08-11)
 
+Write documentation for core modules (2026-08-11)
+
