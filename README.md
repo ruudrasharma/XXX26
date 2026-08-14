@@ -9658,3 +9658,5 @@ Optimize database query performance (2026-08-14)
 
 Add input validation for user forms (2026-08-14)
 
+Add export to CSV functionality (2026-08-14)
+
