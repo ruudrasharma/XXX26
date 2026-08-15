@@ -16712,3 +16712,5 @@ Fix bug in date formatting logic (2026-08-15)
 
 Fix edge case in data parser (2026-08-15)
 
+Update README with usage examples (2026-08-15)
+
