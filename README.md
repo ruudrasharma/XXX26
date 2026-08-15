@@ -9674,3 +9674,5 @@ Fix timezone handling issues (2026-08-15)
 
 Add pagination support (2026-08-15)
 
+Improve error handling in API client (2026-08-15)
+
