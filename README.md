@@ -2882,3 +2882,5 @@ Code cleanup and style fixes (2026-08-16)
 
 Fix edge case in data parser (2026-08-16)
 
+Improve error handling in API client (2026-08-16)
+
