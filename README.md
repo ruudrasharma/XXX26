@@ -9704,3 +9704,5 @@ Update dependencies to latest versions (2026-08-16)
 
 Fix minor UI alignment issues (2026-08-16)
 
+Fix timezone handling issues (2026-08-16)
+
