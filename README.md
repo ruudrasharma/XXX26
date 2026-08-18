@@ -9740,3 +9740,5 @@ Update README with usage examples (2026-08-18)
 
 Update configuration and environment setup (2026-08-18)
 
+Add export to CSV functionality (2026-08-18)
+
