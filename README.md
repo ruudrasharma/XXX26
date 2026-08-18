@@ -9738,3 +9738,5 @@ Add pagination support (2026-08-18)
 
 Update README with usage examples (2026-08-18)
 
+Update configuration and environment setup (2026-08-18)
+
