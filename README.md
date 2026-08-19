@@ -9758,3 +9758,5 @@ Update dependencies to latest versions (2026-08-19)
 
 Optimize database query performance (2026-08-19)
 
+Add export to CSV functionality (2026-08-19)
+
