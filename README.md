@@ -2912,3 +2912,5 @@ Improve error handling in API client (2026-08-20)
 
 Refactor legacy code to use modern patterns (2026-08-20)
 
+Fix bug in date formatting logic (2026-08-20)
+
