@@ -2908,3 +2908,5 @@ Add input validation for user forms (2026-08-20)
 
 Refactor authentication module (2026-08-20)
 
+Improve error handling in API client (2026-08-20)
+
