@@ -2904,3 +2904,5 @@ Optimize database query performance (2026-08-18)
 
 Fix minor UI alignment issues (2026-08-18)
 
+Add input validation for user forms (2026-08-20)
+
