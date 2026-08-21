@@ -9814,3 +9814,5 @@ Code cleanup and style fixes (2026-08-21)
 
 Code cleanup and style fixes (2026-08-21)
 
+Improve search filtering logic (2026-08-21)
+
