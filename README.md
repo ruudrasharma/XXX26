@@ -9806,3 +9806,5 @@ Improve error handling in API client (2026-08-21)
 
 Fix timezone handling issues (2026-08-21)
 
+Fix edge case in data parser (2026-08-21)
+
