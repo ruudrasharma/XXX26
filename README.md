@@ -9820,3 +9820,5 @@ Improve error handling in API client (2026-08-21)
 
 Resolve merge conflicts and clean history (2026-08-21)
 
+Write documentation for core modules (2026-08-21)
+
