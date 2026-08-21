@@ -9790,3 +9790,5 @@ Fix minor UI alignment issues (2026-08-21)
 
 Optimize database query performance (2026-08-21)
 
+Add export to CSV functionality (2026-08-21)
+
