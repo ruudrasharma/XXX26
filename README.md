@@ -9826,3 +9826,5 @@ Add type hints and improve readability (2026-08-21)
 
 Improve search filtering logic (2026-08-21)
 
+Improve search filtering logic (2026-08-22)
+
