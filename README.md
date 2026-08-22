@@ -9844,3 +9844,5 @@ Add unit tests for utility functions (2026-08-22)
 
 Fix minor UI alignment issues (2026-08-22)
 
+Improve search filtering logic (2026-08-22)
+
