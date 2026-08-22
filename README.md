@@ -9846,3 +9846,5 @@ Fix minor UI alignment issues (2026-08-22)
 
 Improve search filtering logic (2026-08-22)
 
+Write documentation for core modules (2026-08-22)
+
