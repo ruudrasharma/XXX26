@@ -9860,3 +9860,5 @@ Improve error handling in API client (2026-08-23)
 
 Fix minor UI alignment issues (2026-08-23)
 
+Write documentation for core modules (2026-08-23)
+
