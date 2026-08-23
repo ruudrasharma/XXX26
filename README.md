@@ -2968,3 +2968,5 @@ Refactor authentication module (2026-08-23)
 
 Fix bug in date formatting logic (2026-08-23)
 
+Write documentation for core modules (2026-08-23)
+
