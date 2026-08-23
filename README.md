@@ -2960,3 +2960,5 @@ Resolve merge conflicts and clean history (2026-08-23)
 
 Refactor authentication module (2026-08-23)
 
+Update README with usage examples (2026-08-23)
+
