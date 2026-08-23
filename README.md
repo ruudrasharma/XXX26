@@ -2954,3 +2954,5 @@ Code cleanup and style fixes (2026-08-22)
 
 Fix edge case in data parser (2026-08-22)
 
+Add input validation for user forms (2026-08-23)
+
