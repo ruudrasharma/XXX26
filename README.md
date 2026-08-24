@@ -9882,3 +9882,5 @@ Resolve merge conflicts and clean history (2026-08-24)
 
 Refactor legacy code to use modern patterns (2026-08-24)
 
+Improve error handling in API client (2026-08-24)
+
