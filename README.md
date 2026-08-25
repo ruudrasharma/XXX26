@@ -9904,3 +9904,5 @@ Refactor authentication module (2026-08-25)
 
 Improve search filtering logic (2026-08-25)
 
+Update README with usage examples (2026-08-25)
+
