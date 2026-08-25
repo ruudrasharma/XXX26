@@ -9898,3 +9898,5 @@ Improve search filtering logic (2026-08-24)
 
 Add type hints and improve readability (2026-08-24)
 
+Fix timezone handling issues (2026-08-25)
+
