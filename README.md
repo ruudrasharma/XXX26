@@ -9918,3 +9918,5 @@ Improve logging and monitoring (2026-08-25)
 
 Update configuration and environment setup (2026-08-25)
 
+Improve search filtering logic (2026-08-25)
+
