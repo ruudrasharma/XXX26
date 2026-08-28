@@ -3018,3 +3018,5 @@ Implement caching layer for frequent calls (2026-08-28)
 
 Optimize database query performance (2026-08-28)
 
+Update README with usage examples (2026-08-28)
+
