@@ -9956,3 +9956,5 @@ Add export to CSV functionality (2026-08-28)
 
 Optimize database query performance (2026-08-28)
 
+Write documentation for core modules (2026-08-28)
+
