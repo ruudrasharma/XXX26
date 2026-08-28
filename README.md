@@ -9968,3 +9968,5 @@ Update CI pipeline configuration (2026-08-28)
 
 Update dependencies to latest versions (2026-08-28)
 
+Add export to CSV functionality (2026-08-28)
+
