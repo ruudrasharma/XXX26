@@ -10004,3 +10004,5 @@ Update README with usage examples (2026-08-29)
 
 Improve search filtering logic (2026-08-29)
 
+Implement caching layer for frequent calls (2026-08-29)
+
