@@ -9988,3 +9988,5 @@ Code cleanup and style fixes (2026-08-29)
 
 Update CI pipeline configuration (2026-08-29)
 
+Add export to CSV functionality (2026-08-29)
+
