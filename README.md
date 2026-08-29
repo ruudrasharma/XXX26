@@ -9990,3 +9990,5 @@ Update CI pipeline configuration (2026-08-29)
 
 Add export to CSV functionality (2026-08-29)
 
+Fix bug in date formatting logic (2026-08-29)
+
