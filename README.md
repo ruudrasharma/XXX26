@@ -10000,3 +10000,5 @@ Fix bug in date formatting logic (2026-08-29)
 
 Write documentation for core modules (2026-08-29)
 
+Update README with usage examples (2026-08-29)
+
