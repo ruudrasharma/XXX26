@@ -10056,3 +10056,5 @@ Fix timezone handling issues (2026-08-31)
 
 Improve search filtering logic (2026-08-31)
 
+Improve error handling in API client (2026-08-31)
+
