@@ -10060,3 +10060,5 @@ Improve error handling in API client (2026-08-31)
 
 Fix timezone handling issues (2026-08-31)
 
+Resolve merge conflicts and clean history (2026-08-31)
+
