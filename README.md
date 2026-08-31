@@ -3062,3 +3062,5 @@ Add input validation for user forms (2026-08-31)
 
 Resolve merge conflicts and clean history (2026-08-31)
 
+Update README with usage examples (2026-08-31)
+
