@@ -3068,3 +3068,5 @@ Update README with usage examples (2026-08-31)
 
 Fix minor UI alignment issues (2026-08-31)
 
+Code cleanup and style fixes (2026-08-31)
+
