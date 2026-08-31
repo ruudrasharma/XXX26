@@ -10062,3 +10062,5 @@ Fix timezone handling issues (2026-08-31)
 
 Resolve merge conflicts and clean history (2026-08-31)
 
+Add export to CSV functionality (2026-08-31)
+
