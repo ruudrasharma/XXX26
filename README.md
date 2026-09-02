@@ -3072,3 +3072,5 @@ Code cleanup and style fixes (2026-08-31)
 
 Write documentation for core modules (2026-09-02)
 
+Improve error handling in API client (2026-09-02)
+
