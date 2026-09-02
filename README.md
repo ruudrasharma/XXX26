@@ -3070,3 +3070,5 @@ Fix minor UI alignment issues (2026-08-31)
 
 Code cleanup and style fixes (2026-08-31)
 
+Write documentation for core modules (2026-09-02)
+
