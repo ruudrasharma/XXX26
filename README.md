@@ -3100,3 +3100,5 @@ Optimize database query performance (2026-09-04)
 
 Update README with usage examples (2026-09-04)
 
+Fix minor UI alignment issues (2026-09-04)
+
