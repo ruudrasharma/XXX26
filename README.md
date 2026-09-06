@@ -10176,3 +10176,5 @@ Update README with usage examples (2026-09-06)
 
 Update dependencies to latest versions (2026-09-06)
 
+Update configuration and environment setup (2026-09-06)
+
