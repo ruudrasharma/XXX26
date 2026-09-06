@@ -10144,3 +10144,5 @@ Fix timezone handling issues (2026-09-06)
 
 Fix edge case in data parser (2026-09-06)
 
+Improve search filtering logic (2026-09-06)
+
