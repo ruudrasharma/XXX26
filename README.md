@@ -10166,3 +10166,5 @@ Update configuration and environment setup (2026-09-06)
 
 Improve logging and monitoring (2026-09-06)
 
+Add export to CSV functionality (2026-09-06)
+
