@@ -10172,3 +10172,5 @@ Add pagination support (2026-09-06)
 
 Refactor legacy code to use modern patterns (2026-09-06)
 
+Update README with usage examples (2026-09-06)
+
