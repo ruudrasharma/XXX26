@@ -10196,3 +10196,5 @@ Implement caching layer for frequent calls (2026-09-06)
 
 Update dependencies to latest versions (2026-09-06)
 
+Write documentation for core modules (2026-09-06)
+
