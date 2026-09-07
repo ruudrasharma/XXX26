@@ -10206,3 +10206,5 @@ Add export to CSV functionality (2026-09-07)
 
 Code cleanup and style fixes (2026-09-07)
 
+Fix timezone handling issues (2026-09-07)
+
