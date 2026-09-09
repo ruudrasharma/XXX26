@@ -10280,3 +10280,5 @@ Update dependencies to latest versions (2026-09-09)
 
 Code cleanup and style fixes (2026-09-09)
 
+Improve error handling in API client (2026-09-09)
+
