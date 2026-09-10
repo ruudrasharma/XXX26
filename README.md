@@ -3190,3 +3190,5 @@ Update dependencies to latest versions (2026-09-10)
 
 Fix edge case in data parser (2026-09-10)
 
+Improve error handling in API client (2026-09-10)
+
