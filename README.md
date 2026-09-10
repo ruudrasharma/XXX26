@@ -3196,3 +3196,5 @@ Code cleanup and style fixes (2026-09-10)
 
 Refactor legacy code to use modern patterns (2026-09-10)
 
+Write documentation for core modules (2026-09-10)
+
