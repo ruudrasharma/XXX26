@@ -10354,3 +10354,5 @@ Resolve merge conflicts and clean history (2026-09-12)
 
 Update CI pipeline configuration (2026-09-12)
 
+Add export to CSV functionality (2026-09-12)
+
