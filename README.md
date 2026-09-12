@@ -10368,3 +10368,5 @@ Improve logging and monitoring (2026-09-12)
 
 Add export to CSV functionality (2026-09-12)
 
+Add pagination support (2026-09-12)
+
