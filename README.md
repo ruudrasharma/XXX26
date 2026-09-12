@@ -10330,3 +10330,5 @@ Refactor authentication module (2026-09-12)
 
 Fix minor UI alignment issues (2026-09-12)
 
+Improve error handling in API client (2026-09-12)
+
