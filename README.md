@@ -10478,3 +10478,5 @@ Add unit tests for utility functions (2026-09-15)
 
 Implement new feature for report generation (2026-09-15)
 
+Add export to CSV functionality (2026-09-15)
+
