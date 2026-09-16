@@ -10508,3 +10508,5 @@ Implement caching layer for frequent calls (2026-09-16)
 
 Resolve merge conflicts and clean history (2026-09-16)
 
+Fix timezone handling issues (2026-09-16)
+
