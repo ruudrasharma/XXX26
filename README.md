@@ -10512,3 +10512,5 @@ Fix timezone handling issues (2026-09-16)
 
 Fix bug in date formatting logic (2026-09-17)
 
+Fix minor UI alignment issues (2026-09-17)
+
