@@ -10526,3 +10526,5 @@ Improve search filtering logic (2026-09-17)
 
 Optimize database query performance (2026-09-17)
 
+Fix bug in date formatting logic (2026-09-17)
+
