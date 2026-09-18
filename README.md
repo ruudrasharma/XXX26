@@ -3284,3 +3284,5 @@ Update README with usage examples (2026-09-18)
 
 Fix bug in date formatting logic (2026-09-18)
 
+Implement caching layer for frequent calls (2026-09-18)
+
