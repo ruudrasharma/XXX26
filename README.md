@@ -3280,3 +3280,5 @@ Code cleanup and style fixes (2026-09-18)
 
 Update configuration and environment setup (2026-09-18)
 
+Update README with usage examples (2026-09-18)
+
