@@ -10558,3 +10558,5 @@ Fix timezone handling issues (2026-09-17)
 
 Add pagination support (2026-09-17)
 
+Update README with usage examples (2026-09-19)
+
