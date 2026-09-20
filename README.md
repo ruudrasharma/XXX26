@@ -10602,3 +10602,5 @@ Fix bug in date formatting logic (2026-09-20)
 
 Handle edge cases in file processing (2026-09-20)
 
+Improve error handling in API client (2026-09-20)
+
