@@ -10592,3 +10592,5 @@ Improve search filtering logic (2026-09-20)
 
 Update README with usage examples (2026-09-20)
 
+Add export to CSV functionality (2026-09-20)
+
