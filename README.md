@@ -3312,3 +3312,5 @@ Fix minor UI alignment issues (2026-09-20)
 
 Add unit tests for utility functions (2026-09-20)
 
+Update README with usage examples (2026-09-20)
+
