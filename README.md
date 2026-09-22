@@ -10670,3 +10670,5 @@ Improve error handling in API client (2026-09-22)
 
 Fix minor UI alignment issues (2026-09-22)
 
+Add export to CSV functionality (2026-09-22)
+
