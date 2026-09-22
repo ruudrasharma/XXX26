@@ -10666,3 +10666,5 @@ Code cleanup and style fixes (2026-09-22)
 
 Refactor legacy code to use modern patterns (2026-09-22)
 
+Improve error handling in API client (2026-09-22)
+
