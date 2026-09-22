@@ -10674,3 +10674,5 @@ Add export to CSV functionality (2026-09-22)
 
 Refactor authentication module (2026-09-22)
 
+Add input validation for user forms (2026-09-22)
+
