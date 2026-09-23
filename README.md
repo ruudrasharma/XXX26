@@ -3334,3 +3334,5 @@ Improve logging and monitoring (2026-09-22)
 
 Fix bug in date formatting logic (2026-09-22)
 
+Update README with usage examples (2026-09-23)
+
