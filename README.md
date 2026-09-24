@@ -10702,3 +10702,5 @@ Refactor legacy code to use modern patterns (2026-09-24)
 
 Resolve merge conflicts and clean history (2026-09-24)
 
+Fix timezone handling issues (2026-09-24)
+
