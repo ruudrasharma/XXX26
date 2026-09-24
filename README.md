@@ -10714,3 +10714,5 @@ Handle edge cases in file processing (2026-09-24)
 
 Fix timezone handling issues (2026-09-24)
 
+Add export to CSV functionality (2026-09-24)
+
