@@ -10704,3 +10704,5 @@ Resolve merge conflicts and clean history (2026-09-24)
 
 Fix timezone handling issues (2026-09-24)
 
+Fix bug in date formatting logic (2026-09-24)
+
