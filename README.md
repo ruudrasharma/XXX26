@@ -3348,3 +3348,5 @@ Add input validation for user forms (2026-09-24)
 
 Add input validation for user forms (2026-09-24)
 
+Update README with usage examples (2026-09-25)
+
