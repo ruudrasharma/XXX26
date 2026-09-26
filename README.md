@@ -10724,3 +10724,5 @@ Improve error handling in API client (2026-09-26)
 
 Implement caching layer for frequent calls (2026-09-26)
 
+Write documentation for core modules (2026-09-26)
+
