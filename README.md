@@ -10718,3 +10718,5 @@ Add export to CSV functionality (2026-09-24)
 
 Update README with usage examples (2026-09-26)
 
+Improve error handling in API client (2026-09-26)
+
