@@ -10756,3 +10756,5 @@ Resolve merge conflicts and clean history (2026-09-27)
 
 Add export to CSV functionality (2026-09-27)
 
+Improve search filtering logic (2026-09-27)
+
