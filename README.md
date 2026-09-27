@@ -10754,3 +10754,5 @@ Optimize database query performance (2026-09-27)
 
 Resolve merge conflicts and clean history (2026-09-27)
 
+Add export to CSV functionality (2026-09-27)
+
