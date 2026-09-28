@@ -10784,3 +10784,5 @@ Code cleanup and style fixes (2026-09-28)
 
 Update dependencies to latest versions (2026-09-28)
 
+Fix minor UI alignment issues (2026-09-28)
+
