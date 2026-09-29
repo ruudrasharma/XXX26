@@ -10798,3 +10798,5 @@ Code cleanup and style fixes (2026-09-29)
 
 Update CI pipeline configuration (2026-09-29)
 
+Write documentation for core modules (2026-09-29)
+
