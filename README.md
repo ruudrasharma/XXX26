@@ -10786,3 +10786,5 @@ Update dependencies to latest versions (2026-09-28)
 
 Fix minor UI alignment issues (2026-09-28)
 
+Refactor legacy code to use modern patterns (2026-09-29)
+
