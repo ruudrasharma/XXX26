@@ -10792,3 +10792,5 @@ Implement caching layer for frequent calls (2026-09-29)
 
 Add type hints and improve readability (2026-09-29)
 
+Fix timezone handling issues (2026-09-29)
+
