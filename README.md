@@ -10810,3 +10810,5 @@ Resolve merge conflicts and clean history (2026-09-29)
 
 Update README with usage examples (2026-09-29)
 
+Update CI pipeline configuration (2026-09-29)
+
