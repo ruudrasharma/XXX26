@@ -3404,3 +3404,5 @@ Handle edge cases in file processing (2026-09-30)
 
 Improve logging and monitoring (2026-09-30)
 
+Write documentation for core modules (2026-09-30)
+
