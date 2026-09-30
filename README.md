@@ -10812,3 +10812,5 @@ Update README with usage examples (2026-09-29)
 
 Update CI pipeline configuration (2026-09-29)
 
+Fix edge case in data parser (2026-09-30)
+
