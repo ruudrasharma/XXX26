@@ -3444,3 +3444,5 @@ Update dependencies to latest versions (2026-10-02)
 
 Improve error handling in API client (2026-10-02)
 
+Add input validation for user forms (2026-10-02)
+
