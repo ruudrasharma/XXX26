@@ -10854,3 +10854,5 @@ Improve logging and monitoring (2026-10-04)
 
 Code cleanup and style fixes (2026-10-04)
 
+Update README with usage examples (2026-10-04)
+
