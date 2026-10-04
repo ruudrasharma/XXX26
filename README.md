@@ -10874,3 +10874,5 @@ Fix bug in date formatting logic (2026-10-04)
 
 Improve search filtering logic (2026-10-04)
 
+Update README with usage examples (2026-10-04)
+
