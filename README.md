@@ -10856,3 +10856,5 @@ Code cleanup and style fixes (2026-10-04)
 
 Update README with usage examples (2026-10-04)
 
+Fix edge case in data parser (2026-10-04)
+
