@@ -3478,3 +3478,5 @@ Implement new feature for report generation (2026-10-04)
 
 Resolve merge conflicts and clean history (2026-10-04)
 
+Write documentation for core modules (2026-10-04)
+
