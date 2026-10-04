@@ -10872,3 +10872,5 @@ Fix minor UI alignment issues (2026-10-04)
 
 Fix bug in date formatting logic (2026-10-04)
 
+Improve search filtering logic (2026-10-04)
+
