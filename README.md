@@ -10906,3 +10906,5 @@ Implement caching layer for frequent calls (2026-10-05)
 
 Update configuration and environment setup (2026-10-06)
 
+Update README with usage examples (2026-10-06)
+
