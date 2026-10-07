@@ -10944,3 +10944,5 @@ Refactor authentication module (2026-10-07)
 
 Resolve merge conflicts and clean history (2026-10-07)
 
+Add export to CSV functionality (2026-10-07)
+
