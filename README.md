@@ -10954,3 +10954,5 @@ Update README with usage examples (2026-10-07)
 
 Add pagination support (2026-10-07)
 
+Resolve merge conflicts and clean history (2026-10-07)
+
