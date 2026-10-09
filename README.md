@@ -10974,3 +10974,5 @@ Fix minor UI alignment issues (2026-10-09)
 
 Update dependencies to latest versions (2026-10-09)
 
+Improve search filtering logic (2026-10-09)
+
