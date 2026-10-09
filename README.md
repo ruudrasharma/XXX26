@@ -10972,3 +10972,5 @@ Improve error handling in API client (2026-10-09)
 
 Fix minor UI alignment issues (2026-10-09)
 
+Update dependencies to latest versions (2026-10-09)
+
