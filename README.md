@@ -11010,3 +11010,5 @@ Update README with usage examples (2026-10-10)
 
 Improve search filtering logic (2026-10-10)
 
+Fix edge case in data parser (2026-10-10)
+
