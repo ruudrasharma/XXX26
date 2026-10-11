@@ -11046,3 +11046,5 @@ Fix minor UI alignment issues (2026-10-11)
 
 Improve error handling in API client (2026-10-11)
 
+Add pagination support (2026-10-11)
+
