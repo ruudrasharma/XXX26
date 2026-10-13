@@ -11090,3 +11090,5 @@ Refactor legacy code to use modern patterns (2026-10-13)
 
 Update dependencies to latest versions (2026-10-13)
 
+Fix minor UI alignment issues (2026-10-13)
+
