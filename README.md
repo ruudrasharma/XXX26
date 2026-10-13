@@ -11072,3 +11072,5 @@ Refactor legacy code to use modern patterns (2026-10-13)
 
 Add type hints and improve readability (2026-10-13)
 
+Add export to CSV functionality (2026-10-13)
+
