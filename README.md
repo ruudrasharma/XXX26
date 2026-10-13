@@ -11082,3 +11082,5 @@ Update README with usage examples (2026-10-13)
 
 Code cleanup and style fixes (2026-10-13)
 
+Write documentation for core modules (2026-10-13)
+
