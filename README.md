@@ -11126,3 +11126,5 @@ Add pagination support (2026-10-14)
 
 Refactor authentication module (2026-10-14)
 
+Fix timezone handling issues (2026-10-14)
+
