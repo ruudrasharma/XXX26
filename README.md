@@ -3620,3 +3620,5 @@ Implement new feature for report generation (2026-10-16)
 
 Write documentation for core modules (2026-10-16)
 
+Refactor legacy code to use modern patterns (2026-10-16)
+
