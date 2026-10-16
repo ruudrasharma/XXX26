@@ -3622,3 +3622,5 @@ Write documentation for core modules (2026-10-16)
 
 Refactor legacy code to use modern patterns (2026-10-16)
 
+Update README with usage examples (2026-10-16)
+
