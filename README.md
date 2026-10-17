@@ -11156,3 +11156,5 @@ Add pagination support (2026-10-17)
 
 Update README with usage examples (2026-10-17)
 
+Improve logging and monitoring (2026-10-17)
+
