@@ -3636,3 +3636,5 @@ Improve logging and monitoring (2026-10-17)
 
 Update dependencies to latest versions (2026-10-17)
 
+Fix minor UI alignment issues (2026-10-17)
+
