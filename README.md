@@ -3638,3 +3638,5 @@ Update dependencies to latest versions (2026-10-17)
 
 Fix minor UI alignment issues (2026-10-17)
 
+Write documentation for core modules (2026-10-17)
+
