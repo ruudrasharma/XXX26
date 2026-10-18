@@ -11186,3 +11186,5 @@ Update dependencies to latest versions (2026-10-18)
 
 Optimize database query performance (2026-10-18)
 
+Fix timezone handling issues (2026-10-18)
+
