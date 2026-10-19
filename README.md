@@ -11202,3 +11202,5 @@ Improve error handling in API client (2026-10-18)
 
 Fix bug in date formatting logic (2026-10-19)
 
+Fix minor UI alignment issues (2026-10-19)
+
