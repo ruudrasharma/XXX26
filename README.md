@@ -11240,3 +11240,5 @@ Resolve merge conflicts and clean history (2026-10-20)
 
 Update README with usage examples (2026-10-20)
 
+Add pagination support (2026-10-20)
+
