@@ -11230,3 +11230,5 @@ Optimize database query performance (2026-10-20)
 
 Refactor legacy code to use modern patterns (2026-10-20)
 
+Add export to CSV functionality (2026-10-20)
+
