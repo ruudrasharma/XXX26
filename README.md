@@ -11286,3 +11286,5 @@ Update README with usage examples (2026-10-21)
 
 Implement caching layer for frequent calls (2026-10-21)
 
+Write documentation for core modules (2026-10-21)
+
