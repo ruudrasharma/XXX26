@@ -11296,3 +11296,5 @@ Write documentation for core modules (2026-10-23)
 
 Optimize database query performance (2026-10-23)
 
+Add export to CSV functionality (2026-10-23)
+
