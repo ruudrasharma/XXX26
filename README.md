@@ -11288,3 +11288,5 @@ Implement caching layer for frequent calls (2026-10-21)
 
 Write documentation for core modules (2026-10-21)
 
+Add export to CSV functionality (2026-10-23)
+
