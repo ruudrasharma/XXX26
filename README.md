@@ -11300,3 +11300,5 @@ Add export to CSV functionality (2026-10-23)
 
 Update configuration and environment setup (2026-10-23)
 
+Improve search filtering logic (2026-10-23)
+
