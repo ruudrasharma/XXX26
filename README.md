@@ -3718,3 +3718,5 @@ Write documentation for core modules (2026-10-23)
 
 Improve error handling in API client (2026-10-23)
 
+Update README with usage examples (2026-10-23)
+
