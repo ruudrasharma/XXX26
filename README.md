@@ -11376,3 +11376,5 @@ Improve logging and monitoring (2026-10-24)
 
 Improve error handling in API client (2026-10-24)
 
+Write documentation for core modules (2026-10-24)
+
