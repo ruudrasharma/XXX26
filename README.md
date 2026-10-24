@@ -11354,3 +11354,5 @@ Add type hints and improve readability (2026-10-24)
 
 Write documentation for core modules (2026-10-24)
 
+Improve search filtering logic (2026-10-24)
+
