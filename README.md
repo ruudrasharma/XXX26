@@ -3722,3 +3722,5 @@ Update README with usage examples (2026-10-23)
 
 Fix edge case in data parser (2026-10-23)
 
+Fix minor UI alignment issues (2026-10-24)
+
