@@ -11338,3 +11338,5 @@ Fix minor UI alignment issues (2026-10-24)
 
 Improve error handling in API client (2026-10-24)
 
+Add export to CSV functionality (2026-10-24)
+
