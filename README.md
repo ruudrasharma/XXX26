@@ -11386,3 +11386,5 @@ Add type hints and improve readability (2026-10-24)
 
 Improve logging and monitoring (2026-10-25)
 
+Improve error handling in API client (2026-10-25)
+
