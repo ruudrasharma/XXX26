@@ -11398,3 +11398,5 @@ Fix bug in date formatting logic (2026-10-25)
 
 Resolve merge conflicts and clean history (2026-10-25)
 
+Fix timezone handling issues (2026-10-25)
+
