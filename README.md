@@ -11400,3 +11400,5 @@ Resolve merge conflicts and clean history (2026-10-25)
 
 Fix timezone handling issues (2026-10-25)
 
+Refactor legacy code to use modern patterns (2026-10-25)
+
