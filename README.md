@@ -3756,3 +3756,5 @@ Implement new feature for report generation (2026-10-25)
 
 Fix minor UI alignment issues (2026-10-25)
 
+Add input validation for user forms (2026-10-25)
+
