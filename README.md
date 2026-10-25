@@ -11404,3 +11404,5 @@ Refactor legacy code to use modern patterns (2026-10-25)
 
 Update CI pipeline configuration (2026-10-25)
 
+Improve error handling in API client (2026-10-25)
+
