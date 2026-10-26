@@ -11418,3 +11418,5 @@ Update configuration and environment setup (2026-10-26)
 
 Implement new feature for report generation (2026-10-26)
 
+Add export to CSV functionality (2026-10-26)
+
