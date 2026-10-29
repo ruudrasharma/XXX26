@@ -11460,3 +11460,5 @@ Add export to CSV functionality (2026-10-29)
 
 Improve search filtering logic (2026-10-29)
 
+Code cleanup and style fixes (2026-10-29)
+
