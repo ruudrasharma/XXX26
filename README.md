@@ -11476,3 +11476,5 @@ Refactor authentication module (2026-10-29)
 
 Add export to CSV functionality (2026-10-29)
 
+Write documentation for core modules (2026-10-29)
+
