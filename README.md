@@ -11466,3 +11466,5 @@ Improve logging and monitoring (2026-10-29)
 
 Add export to CSV functionality (2026-10-29)
 
+Improve error handling in API client (2026-10-29)
+
