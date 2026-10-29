@@ -11458,3 +11458,5 @@ Add export to CSV functionality (2026-10-29)
 
 Add export to CSV functionality (2026-10-29)
 
+Improve search filtering logic (2026-10-29)
+
