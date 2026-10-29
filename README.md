@@ -11474,3 +11474,5 @@ Update dependencies to latest versions (2026-10-29)
 
 Refactor authentication module (2026-10-29)
 
+Add export to CSV functionality (2026-10-29)
+
