@@ -11486,3 +11486,5 @@ Update dependencies to latest versions (2026-10-29)
 
 Update configuration and environment setup (2026-10-29)
 
+Resolve merge conflicts and clean history (2026-10-30)
+
