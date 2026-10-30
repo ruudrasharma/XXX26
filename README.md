@@ -3790,3 +3790,5 @@ Code cleanup and style fixes (2026-10-28)
 
 Optimize database query performance (2026-10-28)
 
+Improve error handling in API client (2026-10-30)
+
