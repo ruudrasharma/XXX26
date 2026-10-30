@@ -3798,3 +3798,5 @@ Fix minor UI alignment issues (2026-10-30)
 
 Code cleanup and style fixes (2026-10-30)
 
+Improve logging and monitoring (2026-10-30)
+
