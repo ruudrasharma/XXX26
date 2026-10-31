@@ -11512,3 +11512,5 @@ Update README with usage examples (2026-10-31)
 
 Update configuration and environment setup (2026-10-31)
 
+Write documentation for core modules (2026-10-31)
+
