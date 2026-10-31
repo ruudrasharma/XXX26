@@ -3808,3 +3808,5 @@ Update README with usage examples (2026-10-31)
 
 Fix minor UI alignment issues (2026-10-31)
 
+Improve error handling in API client (2026-10-31)
+
