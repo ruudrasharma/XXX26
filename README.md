@@ -3806,3 +3806,5 @@ Update README with usage examples (2026-10-31)
 
 Update README with usage examples (2026-10-31)
 
+Fix minor UI alignment issues (2026-10-31)
+
