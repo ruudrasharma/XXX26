@@ -11508,3 +11508,5 @@ Add input validation for user forms (2026-10-31)
 
 Implement caching layer for frequent calls (2026-10-31)
 
+Update README with usage examples (2026-10-31)
+
