@@ -3802,3 +3802,5 @@ Improve logging and monitoring (2026-10-30)
 
 Implement new feature for report generation (2026-10-30)
 
+Update README with usage examples (2026-10-31)
+
