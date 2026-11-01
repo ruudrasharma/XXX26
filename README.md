@@ -3822,3 +3822,5 @@ Implement caching layer for frequent calls (2026-11-01)
 
 Implement caching layer for frequent calls (2026-11-01)
 
+Improve error handling in API client (2026-11-01)
+
