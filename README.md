@@ -3832,3 +3832,5 @@ Update README with usage examples (2026-11-01)
 
 Handle edge cases in file processing (2026-11-02)
 
+Implement caching layer for frequent calls (2026-11-02)
+
