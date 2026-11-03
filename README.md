@@ -11548,3 +11548,5 @@ Improve logging and monitoring (2026-11-03)
 
 Add input validation for user forms (2026-11-03)
 
+Fix timezone handling issues (2026-11-03)
+
