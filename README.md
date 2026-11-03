@@ -11550,3 +11550,5 @@ Add input validation for user forms (2026-11-03)
 
 Fix timezone handling issues (2026-11-03)
 
+Update README with usage examples (2026-11-03)
+
