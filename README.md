@@ -11568,3 +11568,5 @@ Add export to CSV functionality (2026-11-03)
 
 Add export to CSV functionality (2026-11-05)
 
+Fix timezone handling issues (2026-11-05)
+
