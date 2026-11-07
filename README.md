@@ -11584,3 +11584,5 @@ Implement caching layer for frequent calls (2026-11-07)
 
 Add export to CSV functionality (2026-11-07)
 
+Add pagination support (2026-11-07)
+
