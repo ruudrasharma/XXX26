@@ -3884,3 +3884,5 @@ Implement caching layer for frequent calls (2026-11-07)
 
 Fix bug in date formatting logic (2026-11-07)
 
+Update README with usage examples (2026-11-07)
+
