@@ -3930,3 +3930,5 @@ Update configuration and environment setup (2026-11-08)
 
 Code cleanup and style fixes (2026-11-09)
 
+Resolve merge conflicts and clean history (2026-11-09)
+
