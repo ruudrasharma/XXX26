@@ -11646,3 +11646,5 @@ Add pagination support (2026-11-09)
 
 Fix timezone handling issues (2026-11-09)
 
+Add export to CSV functionality (2026-11-09)
+
