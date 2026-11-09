@@ -3932,3 +3932,5 @@ Code cleanup and style fixes (2026-11-09)
 
 Resolve merge conflicts and clean history (2026-11-09)
 
+Refactor legacy code to use modern patterns (2026-11-09)
+
