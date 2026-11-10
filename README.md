@@ -11686,3 +11686,5 @@ Improve logging and monitoring (2026-11-10)
 
 Refactor legacy code to use modern patterns (2026-11-10)
 
+Fix timezone handling issues (2026-11-10)
+
