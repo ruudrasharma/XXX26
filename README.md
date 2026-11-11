@@ -3958,3 +3958,5 @@ Fix minor UI alignment issues (2026-11-11)
 
 Update dependencies to latest versions (2026-11-11)
 
+Code cleanup and style fixes (2026-11-11)
+
