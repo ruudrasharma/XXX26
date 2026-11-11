@@ -11722,3 +11722,5 @@ Fix bug in date formatting logic (2026-11-11)
 
 Add export to CSV functionality (2026-11-11)
 
+Update README with usage examples (2026-11-11)
+
