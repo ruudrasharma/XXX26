@@ -11758,3 +11758,5 @@ Fix edge case in data parser (2026-11-12)
 
 Improve search filtering logic (2026-11-12)
 
+Resolve merge conflicts and clean history (2026-11-12)
+
