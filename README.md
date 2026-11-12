@@ -11750,3 +11750,5 @@ Add export to CSV functionality (2026-11-12)
 
 Improve error handling in API client (2026-11-12)
 
+Add unit tests for utility functions (2026-11-12)
+
