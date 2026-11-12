@@ -3968,3 +3968,5 @@ Add unit tests for utility functions (2026-11-11)
 
 Update README with usage examples (2026-11-12)
 
+Write documentation for core modules (2026-11-12)
+
