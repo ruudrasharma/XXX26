@@ -11822,3 +11822,5 @@ Improve search filtering logic (2026-11-14)
 
 Handle edge cases in file processing (2026-11-14)
 
+Improve error handling in API client (2026-11-14)
+
