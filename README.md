@@ -11798,3 +11798,5 @@ Fix bug in date formatting logic (2026-11-14)
 
 Add pagination support (2026-11-14)
 
+Improve search filtering logic (2026-11-14)
+
