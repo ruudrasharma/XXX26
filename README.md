@@ -3988,3 +3988,5 @@ Resolve merge conflicts and clean history (2026-11-14)
 
 Fix minor UI alignment issues (2026-11-14)
 
+Improve error handling in API client (2026-11-14)
+
