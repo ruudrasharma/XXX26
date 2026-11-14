@@ -11800,3 +11800,5 @@ Add pagination support (2026-11-14)
 
 Improve search filtering logic (2026-11-14)
 
+Update configuration and environment setup (2026-11-14)
+
