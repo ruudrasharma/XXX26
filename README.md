@@ -11828,3 +11828,5 @@ Add export to CSV functionality (2026-11-14)
 
 Update README with usage examples (2026-11-14)
 
+Improve search filtering logic (2026-11-14)
+
