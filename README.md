@@ -3998,3 +3998,5 @@ Code cleanup and style fixes (2026-11-14)
 
 Fix minor UI alignment issues (2026-11-15)
 
+Improve error handling in API client (2026-11-15)
+
