@@ -11862,3 +11862,5 @@ Update README with usage examples (2026-11-18)
 
 Update configuration and environment setup (2026-11-18)
 
+Improve search filtering logic (2026-11-18)
+
