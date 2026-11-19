@@ -11910,3 +11910,5 @@ Add pagination support (2026-11-19)
 
 Fix timezone handling issues (2026-11-19)
 
+Improve logging and monitoring (2026-11-19)
+
