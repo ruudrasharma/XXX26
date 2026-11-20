@@ -11938,3 +11938,5 @@ Write documentation for core modules (2026-11-20)
 
 Update CI pipeline configuration (2026-11-20)
 
+Improve error handling in API client (2026-11-20)
+
