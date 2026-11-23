@@ -12002,3 +12002,5 @@ Fix bug in date formatting logic (2026-11-22)
 
 Add export to CSV functionality (2026-11-23)
 
+Write documentation for core modules (2026-11-23)
+
