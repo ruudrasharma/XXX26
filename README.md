@@ -12008,3 +12008,5 @@ Add type hints and improve readability (2026-11-23)
 
 Add pagination support (2026-11-23)
 
+Improve search filtering logic (2026-11-23)
+
