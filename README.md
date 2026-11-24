@@ -12026,3 +12026,5 @@ Fix bug in date formatting logic (2026-11-24)
 
 Improve logging and monitoring (2026-11-24)
 
+Improve search filtering logic (2026-11-24)
+
