@@ -12068,3 +12068,5 @@ Fix minor UI alignment issues (2026-11-26)
 
 Optimize database query performance (2026-11-26)
 
+Add pagination support (2026-11-26)
+
