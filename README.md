@@ -12064,3 +12064,5 @@ Resolve merge conflicts and clean history (2026-11-26)
 
 Improve search filtering logic (2026-11-26)
 
+Fix minor UI alignment issues (2026-11-26)
+
