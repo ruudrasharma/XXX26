@@ -12058,3 +12058,5 @@ Update configuration and environment setup (2026-11-26)
 
 Resolve merge conflicts and clean history (2026-11-26)
 
+Improve error handling in API client (2026-11-26)
+
