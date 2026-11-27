@@ -12096,3 +12096,5 @@ Update dependencies to latest versions (2026-11-27)
 
 Implement caching layer for frequent calls (2026-11-27)
 
+Add export to CSV functionality (2026-11-27)
+
