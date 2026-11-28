@@ -12112,3 +12112,5 @@ Add type hints and improve readability (2026-11-28)
 
 Improve error handling in API client (2026-11-28)
 
+Add export to CSV functionality (2026-11-28)
+
