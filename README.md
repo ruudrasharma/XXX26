@@ -4152,3 +4152,5 @@ Update dependencies to latest versions (2026-11-28)
 
 Fix minor UI alignment issues (2026-11-28)
 
+Fix bug in date formatting logic (2026-11-28)
+
