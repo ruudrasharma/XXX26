@@ -12146,3 +12146,5 @@ Update CI pipeline configuration (2026-11-28)
 
 Add pagination support (2026-11-28)
 
+Update README with usage examples (2026-11-28)
+
