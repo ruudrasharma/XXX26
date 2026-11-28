@@ -12148,3 +12148,5 @@ Add pagination support (2026-11-28)
 
 Update README with usage examples (2026-11-28)
 
+Fix edge case in data parser (2026-11-28)
+
