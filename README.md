@@ -12142,3 +12142,5 @@ Update dependencies to latest versions (2026-11-28)
 
 Resolve merge conflicts and clean history (2026-11-28)
 
+Update CI pipeline configuration (2026-11-28)
+
