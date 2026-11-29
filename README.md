@@ -4168,3 +4168,5 @@ Write documentation for core modules (2026-11-29)
 
 Improve error handling in API client (2026-11-29)
 
+Add unit tests for utility functions (2026-11-29)
+
