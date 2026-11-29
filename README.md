@@ -12170,3 +12170,5 @@ Update configuration and environment setup (2026-11-29)
 
 Update configuration and environment setup (2026-11-29)
 
+Write documentation for core modules (2026-11-29)
+
