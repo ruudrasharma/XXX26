@@ -4162,3 +4162,5 @@ Add type hints and improve readability (2026-11-29)
 
 Update dependencies to latest versions (2026-11-29)
 
+Fix minor UI alignment issues (2026-11-29)
+
