@@ -4166,3 +4166,5 @@ Fix minor UI alignment issues (2026-11-29)
 
 Write documentation for core modules (2026-11-29)
 
+Improve error handling in API client (2026-11-29)
+
