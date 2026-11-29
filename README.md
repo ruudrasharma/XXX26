@@ -12182,3 +12182,5 @@ Update README with usage examples (2026-11-29)
 
 Add type hints and improve readability (2026-11-29)
 
+Improve logging and monitoring (2026-11-29)
+
