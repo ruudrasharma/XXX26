@@ -12206,3 +12206,5 @@ Update README with usage examples (2026-11-30)
 
 Improve logging and monitoring (2026-11-30)
 
+Update CI pipeline configuration (2026-11-30)
+
