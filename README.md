@@ -4190,3 +4190,5 @@ Resolve merge conflicts and clean history (2026-11-30)
 
 Fix minor UI alignment issues (2026-11-30)
 
+Fix bug in date formatting logic (2026-11-30)
+
