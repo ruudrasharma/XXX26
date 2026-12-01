@@ -4208,3 +4208,5 @@ Improve error handling in API client (2026-12-01)
 
 Fix minor UI alignment issues (2026-12-01)
 
+Refactor legacy code to use modern patterns (2026-12-01)
+
