@@ -12234,3 +12234,5 @@ Resolve merge conflicts and clean history (2026-12-01)
 
 Update README with usage examples (2026-12-01)
 
+Code cleanup and style fixes (2026-12-01)
+
