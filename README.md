@@ -12232,3 +12232,5 @@ Add type hints and improve readability (2026-12-01)
 
 Resolve merge conflicts and clean history (2026-12-01)
 
+Update README with usage examples (2026-12-01)
+
