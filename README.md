@@ -12226,3 +12226,5 @@ Fix edge case in data parser (2026-12-01)
 
 Write documentation for core modules (2026-12-01)
 
+Improve search filtering logic (2026-12-01)
+
