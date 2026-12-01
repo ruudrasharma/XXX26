@@ -4196,3 +4196,5 @@ Fix edge case in data parser (2026-11-30)
 
 Refactor legacy code to use modern patterns (2026-12-01)
 
+Fix minor UI alignment issues (2026-12-01)
+
