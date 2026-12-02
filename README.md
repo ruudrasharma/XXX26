@@ -12238,3 +12238,5 @@ Code cleanup and style fixes (2026-12-01)
 
 Improve error handling in API client (2026-12-02)
 
+Resolve merge conflicts and clean history (2026-12-02)
+
