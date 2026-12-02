@@ -4222,3 +4222,5 @@ Fix bug in date formatting logic (2026-12-02)
 
 Fix edge case in data parser (2026-12-02)
 
+Fix minor UI alignment issues (2026-12-02)
+
