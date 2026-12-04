@@ -12272,3 +12272,5 @@ Fix bug in date formatting logic (2026-12-04)
 
 Fix minor UI alignment issues (2026-12-04)
 
+Add pagination support (2026-12-04)
+
