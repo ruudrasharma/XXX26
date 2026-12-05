@@ -12310,3 +12310,5 @@ Fix timezone handling issues (2026-12-05)
 
 Improve error handling in API client (2026-12-05)
 
+Update README with usage examples (2026-12-05)
+
