@@ -4248,3 +4248,5 @@ Handle edge cases in file processing (2026-12-05)
 
 Optimize database query performance (2026-12-05)
 
+Update README with usage examples (2026-12-05)
+
