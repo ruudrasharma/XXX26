@@ -12358,3 +12358,5 @@ Fix bug in date formatting logic (2026-12-06)
 
 Update configuration and environment setup (2026-12-06)
 
+Add export to CSV functionality (2026-12-06)
+
