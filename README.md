@@ -12364,3 +12364,5 @@ Add export to CSV functionality (2026-12-06)
 
 Handle edge cases in file processing (2026-12-06)
 
+Update README with usage examples (2026-12-06)
+
