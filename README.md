@@ -12336,3 +12336,5 @@ Update configuration and environment setup (2026-12-06)
 
 Fix edge case in data parser (2026-12-06)
 
+Add export to CSV functionality (2026-12-06)
+
