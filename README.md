@@ -12372,3 +12372,5 @@ Add export to CSV functionality (2026-12-07)
 
 Refactor legacy code to use modern patterns (2026-12-07)
 
+Add pagination support (2026-12-07)
+
