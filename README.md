@@ -12368,3 +12368,5 @@ Update README with usage examples (2026-12-06)
 
 Add pagination support (2026-12-07)
 
+Add export to CSV functionality (2026-12-07)
+
