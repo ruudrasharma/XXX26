@@ -4282,3 +4282,5 @@ Write documentation for core modules (2026-12-06)
 
 Write documentation for core modules (2026-12-07)
 
+Refactor legacy code to use modern patterns (2026-12-07)
+
