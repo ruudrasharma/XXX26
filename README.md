@@ -4310,3 +4310,5 @@ Improve error handling in API client (2026-12-08)
 
 Refactor legacy code to use modern patterns (2026-12-08)
 
+Resolve merge conflicts and clean history (2026-12-08)
+
