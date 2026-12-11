@@ -12408,3 +12408,5 @@ Update configuration and environment setup (2026-12-11)
 
 Resolve merge conflicts and clean history (2026-12-11)
 
+Fix timezone handling issues (2026-12-11)
+
