@@ -12412,3 +12412,5 @@ Fix timezone handling issues (2026-12-11)
 
 Refactor authentication module (2026-12-11)
 
+Improve search filtering logic (2026-12-12)
+
