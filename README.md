@@ -4352,3 +4352,5 @@ Fix minor UI alignment issues (2026-12-12)
 
 Optimize database query performance (2026-12-12)
 
+Write documentation for core modules (2026-12-12)
+
