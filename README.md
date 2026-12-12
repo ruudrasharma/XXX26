@@ -12414,3 +12414,5 @@ Refactor authentication module (2026-12-11)
 
 Improve search filtering logic (2026-12-12)
 
+Add export to CSV functionality (2026-12-12)
+
