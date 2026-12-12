@@ -12430,3 +12430,5 @@ Add unit tests for utility functions (2026-12-12)
 
 Add unit tests for utility functions (2026-12-12)
 
+Improve error handling in API client (2026-12-12)
+
