@@ -12448,3 +12448,5 @@ Improve logging and monitoring (2026-12-13)
 
 Add pagination support (2026-12-13)
 
+Resolve merge conflicts and clean history (2026-12-13)
+
