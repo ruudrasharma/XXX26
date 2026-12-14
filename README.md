@@ -12454,3 +12454,5 @@ Resolve merge conflicts and clean history (2026-12-14)
 
 Fix edge case in data parser (2026-12-14)
 
+Add export to CSV functionality (2026-12-14)
+
