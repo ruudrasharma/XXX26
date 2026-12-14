@@ -12464,3 +12464,5 @@ Add export to CSV functionality (2026-12-14)
 
 Improve error handling in API client (2026-12-14)
 
+Fix minor UI alignment issues (2026-12-14)
+
