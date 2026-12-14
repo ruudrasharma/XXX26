@@ -12462,3 +12462,5 @@ Fix timezone handling issues (2026-12-14)
 
 Add export to CSV functionality (2026-12-14)
 
+Improve error handling in API client (2026-12-14)
+
