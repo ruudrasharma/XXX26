@@ -4390,3 +4390,5 @@ Code cleanup and style fixes (2026-12-15)
 
 Add unit tests for utility functions (2026-12-15)
 
+Refactor legacy code to use modern patterns (2026-12-15)
+
