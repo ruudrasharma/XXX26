@@ -12466,3 +12466,5 @@ Improve error handling in API client (2026-12-14)
 
 Fix minor UI alignment issues (2026-12-14)
 
+Add type hints and improve readability (2026-12-15)
+
