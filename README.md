@@ -12528,3 +12528,5 @@ Add pagination support (2026-12-16)
 
 Resolve merge conflicts and clean history (2026-12-16)
 
+Add export to CSV functionality (2026-12-16)
+
