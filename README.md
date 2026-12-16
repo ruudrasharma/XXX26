@@ -12532,3 +12532,5 @@ Add export to CSV functionality (2026-12-16)
 
 Write documentation for core modules (2026-12-16)
 
+Improve search filtering logic (2026-12-16)
+
