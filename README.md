@@ -12586,3 +12586,5 @@ Update dependencies to latest versions (2026-12-19)
 
 Add pagination support (2026-12-19)
 
+Improve logging and monitoring (2026-12-19)
+
