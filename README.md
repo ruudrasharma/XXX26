@@ -4462,3 +4462,5 @@ Update dependencies to latest versions (2026-12-20)
 
 Update README with usage examples (2026-12-20)
 
+Fix bug in date formatting logic (2026-12-20)
+
