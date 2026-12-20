@@ -4460,3 +4460,5 @@ Improve logging and monitoring (2026-12-20)
 
 Update dependencies to latest versions (2026-12-20)
 
+Update README with usage examples (2026-12-20)
+
