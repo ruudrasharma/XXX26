@@ -12660,3 +12660,5 @@ Code cleanup and style fixes (2026-12-20)
 
 Fix edge case in data parser (2026-12-21)
 
+Add pagination support (2026-12-21)
+
