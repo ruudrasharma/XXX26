@@ -4478,3 +4478,5 @@ Add type hints and improve readability (2026-12-21)
 
 Implement new feature for report generation (2026-12-21)
 
+Improve error handling in API client (2026-12-21)
+
