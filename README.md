@@ -12686,3 +12686,5 @@ Fix edge case in data parser (2026-12-21)
 
 Update CI pipeline configuration (2026-12-21)
 
+Add export to CSV functionality (2026-12-22)
+
