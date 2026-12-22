@@ -12690,3 +12690,5 @@ Add export to CSV functionality (2026-12-22)
 
 Add export to CSV functionality (2026-12-22)
 
+Add input validation for user forms (2026-12-22)
+
