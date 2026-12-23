@@ -12702,3 +12702,5 @@ Fix edge case in data parser (2026-12-22)
 
 Improve logging and monitoring (2026-12-22)
 
+Improve error handling in API client (2026-12-23)
+
