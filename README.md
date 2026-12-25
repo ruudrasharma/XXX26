@@ -4512,3 +4512,5 @@ Fix minor UI alignment issues (2026-12-25)
 
 Update README with usage examples (2026-12-25)
 
+Improve error handling in API client (2026-12-25)
+
