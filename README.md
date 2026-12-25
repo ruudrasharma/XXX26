@@ -12716,3 +12716,5 @@ Refactor authentication module (2026-12-25)
 
 Improve logging and monitoring (2026-12-25)
 
+Add export to CSV functionality (2026-12-25)
+
