@@ -4510,3 +4510,5 @@ Add type hints and improve readability (2026-12-25)
 
 Fix minor UI alignment issues (2026-12-25)
 
+Update README with usage examples (2026-12-25)
+
