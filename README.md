@@ -12736,3 +12736,5 @@ Fix timezone handling issues (2026-12-25)
 
 Optimize database query performance (2026-12-25)
 
+Improve search filtering logic (2026-12-25)
+
