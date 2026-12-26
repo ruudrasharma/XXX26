@@ -12746,3 +12746,5 @@ Refactor legacy code to use modern patterns (2026-12-26)
 
 Refactor legacy code to use modern patterns (2026-12-26)
 
+Add export to CSV functionality (2026-12-26)
+
