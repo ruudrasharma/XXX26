@@ -12768,3 +12768,5 @@ Code cleanup and style fixes (2026-12-26)
 
 Add type hints and improve readability (2026-12-26)
 
+Improve error handling in API client (2026-12-26)
+
