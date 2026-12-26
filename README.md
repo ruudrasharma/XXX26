@@ -12766,3 +12766,5 @@ Update README with usage examples (2026-12-26)
 
 Code cleanup and style fixes (2026-12-26)
 
+Add type hints and improve readability (2026-12-26)
+
