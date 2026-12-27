@@ -12800,3 +12800,5 @@ Fix bug in date formatting logic (2026-12-27)
 
 Add input validation for user forms (2026-12-27)
 
+Add export to CSV functionality (2026-12-27)
+
