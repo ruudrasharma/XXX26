@@ -12816,3 +12816,5 @@ Improve search filtering logic (2026-12-27)
 
 Fix timezone handling issues (2026-12-27)
 
+Fix bug in date formatting logic (2026-12-27)
+
