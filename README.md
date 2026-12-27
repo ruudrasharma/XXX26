@@ -12814,3 +12814,5 @@ Fix minor UI alignment issues (2026-12-27)
 
 Improve search filtering logic (2026-12-27)
 
+Fix timezone handling issues (2026-12-27)
+
