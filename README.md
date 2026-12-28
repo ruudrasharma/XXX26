@@ -4548,3 +4548,5 @@ Update README with usage examples (2026-12-28)
 
 Update README with usage examples (2026-12-28)
 
+Update configuration and environment setup (2026-12-28)
+
