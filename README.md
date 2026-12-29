@@ -4570,3 +4570,5 @@ Code cleanup and style fixes (2026-12-29)
 
 Update README with usage examples (2026-12-29)
 
+Fix minor UI alignment issues (2026-12-29)
+
