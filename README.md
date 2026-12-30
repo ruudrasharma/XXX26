@@ -12888,3 +12888,5 @@ Add type hints and improve readability (2026-12-30)
 
 Update README with usage examples (2026-12-30)
 
+Improve search filtering logic (2026-12-30)
+
