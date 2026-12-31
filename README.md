@@ -12932,3 +12932,5 @@ Improve error handling in API client (2026-12-31)
 
 Add input validation for user forms (2026-12-31)
 
+Fix timezone handling issues (2026-12-31)
+
