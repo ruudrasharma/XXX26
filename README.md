@@ -12910,3 +12910,5 @@ Add pagination support (2026-12-30)
 
 Update CI pipeline configuration (2026-12-31)
 
+Fix bug in date formatting logic (2026-12-31)
+
