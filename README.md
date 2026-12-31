@@ -12930,3 +12930,5 @@ Add export to CSV functionality (2026-12-31)
 
 Improve error handling in API client (2026-12-31)
 
+Add input validation for user forms (2026-12-31)
+
