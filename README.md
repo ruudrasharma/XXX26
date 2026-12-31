@@ -12918,3 +12918,5 @@ Fix minor UI alignment issues (2026-12-31)
 
 Add export to CSV functionality (2026-12-31)
 
+Fix edge case in data parser (2026-12-31)
+
